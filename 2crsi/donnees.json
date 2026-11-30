@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-11-30",
- "mis_a_jour": "2026-11-30T09:10",
+ "mis_a_jour": "2026-11-30T13:00",
  "arrete_au": "2026-11-30",
  "version_provisoire": false,
  "config": {
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 214,
-  "sources": 295
+  "evenements": 215,
+  "sources": 298
  },
  "evenements": [
   {
@@ -9631,6 +9631,37 @@
    "majeur": true
   },
   {
+   "id": "2026-11-30_documents-ag",
+   "date": "2026-11-30",
+   "date_affichee": "30 nov. 2026",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Documents de l'AG du 17/12/2026 : 24 résolutions, la nomination d'une administratrice n'y figure plus, FIBA proposé comme second commissaire aux comptes",
+   "texte": "Documents mis en ligne le 30/11/2026 sur le site investisseurs : rapport du conseil sur les résolutions, texte des projets de résolutions, projet de statuts. Le texte compte 24 résolutions, contre 25 dans l'avis de réunion du 11/11/2026. La nomination de Madame Audrey Nodin-Parsons comme administratrice, 8e résolution de l'avis, ne figure ni dans le texte ni dans le rapport du conseil, qui n'en dit rien ; les résolutions suivantes sont décalées d'un rang. La démission de Nathalie Roos reste soumise à la prise d'acte de l'assemblée (7e résolution), sans autre nomination. Commissariat aux comptes (8e résolution) : il est proposé de nommer FIBA, société par actions simplifiée à Schiltigheim, second commissaire aux comptes titulaire pour six exercices, et de lui confier « une mission complémentaire de régularisation au titre des exercices clos le 30 juin 2024 et le 30 juin 2025 » ; le motif est celui de l'avis (conditions de l'exemption de comptes consolidés non réunies pour ces deux exercices). Conventions réglementées : le rapport décrit les quatre conventions de la 5e résolution : convention-cadre d'achat de composants avec Alispalu, « dans la limite de 3 000 000 euros de commandes par exercice social » ; prestations de services à Aether Infrastructures, 2CRSi étant prestataire « à des conditions de marché » ; prestations de support de Holding Alain Wilmouth, « refacturées à la Société à leur coût complet, sans marge » ; contrat d'études et de conception d'AI Factory (projet B300) conclu avec Holding Alain Wilmouth le 29 juin 2026 avec effet au 2 juillet 2024, « avec cession exclusive des droits de propriété intellectuelle ». La 6e résolution ratifie les deux dernières : la première a reçu un commencement d'exécution le 1er juin 2025, avant l'autorisation du conseil du 29 juin 2026 ; la seconde le 2 juillet 2024, avant l'autorisation du conseil du 30 octobre 2026. Sans changement par rapport à l'avis : bénéfice social de 24 173 689,28 € affecté à la réserve légale et au report à nouveau, sans dividende ; bénéfice consolidé de 17 010 723,02 € ; rachat d'actions au prix maximum de 40 €, soit 89 332 392 € au plus ; délégations d'augmentation de capital aux mêmes plafonds. Le projet de statuts conserve le droit de vote double des actions inscrites au nominatif depuis deux ans (article 11.3). La page ne comporte ni avis de convocation ni rapport spécial du commissaire aux comptes à la date du relevé.",
+   "sources": [
+    "S307",
+    "S308",
+    "S309",
+    "S213"
+   ],
+   "sources_libelle": [
+    "Rapport du conseil sur les résolutions de l'AG du 17/12/2026",
+    "Texte des projets de résolutions de l'AG du 17/12/2026",
+    "Projet de modification des statuts",
+    "BALO n° 135 du 11/11/2026, avis de réunion"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-11_balo-avis-ag"
+    }
+   ],
+   "majeur": false
+  },
+  {
    "id": "2026-12-17_ag-2026",
    "date": "2026-12-17",
    "date_affichee": "17 déc. 2026",
@@ -13276,6 +13307,36 @@
    "url": "https://vates.tech/blog/simplifying-it-2crsis-mona-servers-with-xcp-ng-onboard",
    "archive": "reference",
    "note": "Lu par résumé le 27/11/2026 ; texte intégral non archivé. Source tierce (partenaire)."
+  },
+  {
+   "id": "S307",
+   "date_source": "2026-11-30",
+   "type": "officiel",
+   "reference": "2CRSi, rapport du conseil d'administration exposant les projets de résolutions soumis à l'assemblée générale mixte du 17/12/2026 (15 p.), mis en ligne le 30/11/2026 sur le site investisseurs",
+   "url": "https://investors.2crsi.com/blog/assemblees-generales-7/assemblee-generale-mixte-du-17-decembre-2026-191",
+   "archive": "integral",
+   "note": "Texte : textes/S307.txt ; PDF : textes/pdf/S307.pdf (transmis par l'utilisateur le 30/11/2026). Page publiée le 30/11/2026 à 11 h 26 ; l'adresse directe du PDF comporte un jeton d'accès, d'où le lien vers la page.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S308",
+   "date_source": "2026-11-30",
+   "type": "officiel",
+   "reference": "2CRSi, texte des projets de résolutions de l'assemblée générale mixte du 17/12/2026 (24 résolutions, 19 p.), mis en ligne le 30/11/2026 sur le site investisseurs",
+   "url": "https://investors.2crsi.com/blog/assemblees-generales-7/assemblee-generale-mixte-du-17-decembre-2026-191",
+   "archive": "integral",
+   "note": "Texte : textes/S308.txt ; PDF : textes/pdf/S308.pdf (transmis par l'utilisateur le 30/11/2026).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S309",
+   "date_source": "2026-11-30",
+   "type": "officiel",
+   "reference": "2CRSi, projet de modification des statuts soumis à l'assemblée générale mixte du 17/12/2026 (11 p.), mis en ligne le 30/11/2026 sur le site investisseurs",
+   "url": "https://investors.2crsi.com/blog/assemblees-generales-7/assemblee-generale-mixte-du-17-decembre-2026-191",
+   "archive": "integral",
+   "note": "Texte : textes/S309.txt ; PDF : textes/pdf/S309.pdf (transmis par l'utilisateur le 30/11/2026).",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
