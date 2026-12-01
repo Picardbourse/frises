@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-11-30",
- "mis_a_jour": "2026-11-30T13:00",
- "arrete_au": "2026-11-30",
+ "genere_le": "2026-12-01",
+ "mis_a_jour": "2026-12-01T07:16",
+ "arrete_au": "2026-12-01",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 215,
-  "sources": 298
+  "evenements": 216,
+  "sources": 301
  },
  "evenements": [
   {
@@ -693,6 +693,54 @@
       "volume": 47017,
       "variation_pct": 4.3,
       "volume_vs_moy20": 1.5
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
+   "id": "2023-07-26_mazars-co-commissaire",
+   "date": "2023-07-26",
+   "date_affichee": "26 juil. 2023",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Avis de réunion : le conseil propose Mazars comme co-commissaire aux comptes en remplacement d'EY ; la résolution ne figure plus dans l'avis d'octobre",
+   "texte": "L'avis de réunion publié au BALO le 26/07/2023 pour l'assemblée du 31/08/2023 contient une cinquième résolution : « Sur proposition du Conseil d'administration, l'Assemblée Générale nomme Mazars en remplacement du cabinet Ernst & Young Audit, dont le mandat arrive à échéance à l'issue de la présente assemblée, aux fonctions de co-commissaire aux comptes titulaire pour une durée de six exercices ». Le 16/08/2023, un avis d'ajournement indique que l'assemblée « a été ajournée sine die par la Société » ; le communiqué du 11/08/2023 l'explique par la vente de la branche distribution, « qui a perturbé les processus de clôture et d'audit des comptes du Groupe ». L'avis préalable du 25/10/2023 pour l'assemblée du 30/11/2023 compte 21 résolutions, comme celui de juillet ; la nomination de Mazars n'y figure plus, ni aucune autre résolution sur les commissaires aux comptes (recherche de mots). Aucune pièce lue n'en donne la raison. Les rapports sur les comptes des deux exercices suivants sont signés par un seul commissaire aux comptes. Les citations des avis viennent du jeu de données ouvert du BALO (DILA) ; les PDF du Journal officiel n'ont pas été ouverts.",
+   "sources": [
+    "S310",
+    "S311",
+    "S312",
+    "S283"
+   ],
+   "sources_libelle": [
+    "BALO n° 89 du 26/07/2023, avis de réunion, cinquième résolution",
+    "BALO n° 98 du 16/08/2023, avis d'ajournement",
+    "BALO n° 128 du 25/10/2023, avis préalable",
+    "CP 2CRSi du 11/08/2023"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2023-07-26",
+      "cloture": 1.805,
+      "volume": 10845,
+      "variation_pct": -2.4,
+      "volume_vs_moy20": 0.3
+     },
+     {
+      "role": "suivante",
+      "date": "2023-07-27",
+      "cloture": 1.625,
+      "volume": 92492,
+      "variation_pct": -10.0,
+      "volume_vs_moy20": 2.7
      }
     ]
    },
@@ -1320,7 +1368,7 @@
    ],
    "statut": "doc",
    "titre": "Comptes 2023-24 (16 mois) certifiés par la seule Fiduciaire de Révision ; honoraires d'audit du groupe : 123 k€ contre 309 k€",
-   "texte": "Le rapport financier annuel 2023-24 (exercice de 16 mois clos le 30/06/2024) contient un « Rapport du commissaire aux comptes sur les comptes consolidés », signé « Fait à Didenheim, le 07 novembre 2024 » par la seule Société Fiduciaire de Révision (pp. 136-140). Ernst & Young Audit, commissaire aux comptes de 2CRSi depuis l'assemblée générale du 25/09/2017 et cosignataire des rapports antérieurs avec la Fiduciaire, n'y figure pas. Le même rapport indique (§ 9.5, p. 128) que les honoraires au titre des missions de commissariat aux comptes du groupe « s'élèvent à 123 K€ au titre de l'exercice clos au 30/06/2024, contre 309 K€ au 28/02/2023 ».",
+   "texte": "Le rapport financier annuel 2023-24 (exercice de 16 mois clos le 30/06/2024) contient un « Rapport du commissaire aux comptes sur les comptes consolidés », signé « Fait à Didenheim, le 07 novembre 2024 » par la seule Société Fiduciaire de Révision (pp. 136-140). Ernst & Young Audit, commissaire aux comptes de 2CRSi depuis l'assemblée générale du 25/09/2017 et cosignataire des rapports antérieurs avec la Fiduciaire, n'y figure pas. Le même rapport indique (§ 9.5, p. 128) que les honoraires au titre des missions de commissariat aux comptes du groupe « s'élèvent à 123 K€ au titre de l'exercice clos au 30/06/2024, contre 309 K€ au 28/02/2023 ». Le même rapport présente les comptes consolidés comme facultatifs : « Bien que le Groupe 2CRSi n'est plus soumis à l'obligation d'établir les comptes consolidés suite à son passage de Euronext Paris vers Euronext Growth, la société a tout de même décidé de les établir de manière volontaire afin d'assurer la transparence de ses comptes » (rapport de gestion, remarque liminaire) ; et, au § 1.6.3.4 : « dans la mesure où la Société est contrôlée par la société HAW, elle n'est plus tenue d'établir des comptes consolidés en IFRS comme elle le faisait par le passé ». La résolution soumise à l'assemblée du 17/12/2026 constate que les conditions de l'exemption d'établissement de comptes consolidés n'étaient pas réunies pour cet exercice.",
    "sources": [
     "S203",
     "S205"
@@ -1330,7 +1378,12 @@
     "Rapport des commissaires aux comptes au 29/02/2020"
    ],
    "engagements": [],
-   "liens": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2023-07-26_mazars-co-commissaire"
+    }
+   ],
    "seance": {
     "jour_de_bourse": true,
     "heure": null,
@@ -2225,7 +2278,7 @@
    ],
    "statut": "doc",
    "titre": "Comptes 2024-25 certifiés par la seule Fiduciaire de Révision ; honoraires d'audit du groupe : 160 k€",
-   "texte": "Le rapport financier annuel 2024-25 contient un « Rapport du commissaire aux comptes sur les comptes consolidés », signé « Fait à Didenheim, le 30 octobre 2025 » par la seule Société Fiduciaire de Révision (pp. 122-125). Honoraires au titre des missions de commissariat aux comptes du groupe : « 160 k€ au titre de l'exercice clos au 30 juin 2025, contre 123 k€ au 30 juin 2024 ». Le rapport 2025-26 donne 165 K€ pour l'exercice 2024-25 et 227 K€ pour 2025-26. À l'AG du 18/12/2025, le mandat de la Fiduciaire n'est pas renouvelé et Ernst & Young Audit est nommé.",
+   "texte": "Le rapport financier annuel 2024-25 contient un « Rapport du commissaire aux comptes sur les comptes consolidés », signé « Fait à Didenheim, le 30 octobre 2025 » par la seule Société Fiduciaire de Révision (pp. 122-125). Honoraires au titre des missions de commissariat aux comptes du groupe : « 160 k€ au titre de l'exercice clos au 30 juin 2025, contre 123 k€ au 30 juin 2024 ». Le rapport 2025-26 donne 165 K€ pour l'exercice 2024-25 et 227 K€ pour 2025-26. À l'AG du 18/12/2025, le mandat de la Fiduciaire n'est pas renouvelé et Ernst & Young Audit est nommé. Le rapport 2024-25 reprend, en tête du rapport de gestion et des informations consolidées, la remarque : « Bien que le Groupe 2CRSi ne soit plus soumis à l'obligation d'établir les comptes consolidés suite à son passage de Euronext Paris vers Euronext Growth, la société a tout de même décidé de les établir de manière volontaire afin d'assurer la transparence de ses comptes ». Cette remarque ne figure plus dans le rapport 2025-26 (recherche de mots). La résolution soumise à l'assemblée du 17/12/2026 constate que les conditions de l'exemption n'étaient pas réunies pour l'exercice clos le 30 juin 2025.",
    "sources": [
     "S178",
     "S173"
@@ -9657,6 +9710,14 @@
     {
      "type": "precise",
      "cible": "2026-11-11_balo-avis-ag"
+    },
+    {
+     "type": "precise",
+     "cible": "2025-10-30_cac-fiduciaire-2425"
+    },
+    {
+     "type": "precise",
+     "cible": "2023-07-26_mazars-co-commissaire"
     }
    ],
    "majeur": false
@@ -13336,6 +13397,36 @@
    "url": "https://investors.2crsi.com/blog/assemblees-generales-7/assemblee-generale-mixte-du-17-decembre-2026-191",
    "archive": "integral",
    "note": "Texte : textes/S309.txt ; PDF : textes/pdf/S309.pdf (transmis par l'utilisateur le 30/11/2026).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S310",
+   "date_source": "2023-07-26",
+   "type": "officiel",
+   "reference": "BALO n° 89 du 26/07/2023, affaire n° 2303433 : 2CRSi, avis de réunion de l'assemblée générale mixte convoquée pour le 31/08/2023 (cinquième résolution : nomination de Mazars comme co-commissaire aux comptes titulaire)",
+   "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2023/0726/202307262303433.pdf",
+   "archive": "integral",
+   "note": "Texte : textes/S310.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026) ; le PDF du Journal officiel n'a pas été ouvert.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S311",
+   "date_source": "2023-08-16",
+   "type": "officiel",
+   "reference": "BALO n° 98 du 16/08/2023, affaire n° 2303680 : 2CRSi, avis d'ajournement de l'assemblée générale mixte du 31/08/2023",
+   "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2023/0816/202308162303680.pdf",
+   "archive": "integral",
+   "note": "Texte : textes/S311.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026) ; PDF non ouvert.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S312",
+   "date_source": "2023-10-25",
+   "type": "officiel",
+   "reference": "BALO n° 128 du 25/10/2023, affaire n° 2304111 : 2CRSi, avis préalable de l'assemblée générale mixte du 30/11/2023 (21 résolutions)",
+   "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2023/1025/202310252304111.pdf",
+   "archive": "integral",
+   "note": "Texte : textes/S312.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026) ; PDF non ouvert. Recherche de mots : « Mazars », « Ernst », « Fiduciaire » et « co-commissaire » absents.",
    "texte_archive": "sources_textes.json"
   }
  ],
