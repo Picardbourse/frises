@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-01",
- "mis_a_jour": "2026-12-01T17:22",
+ "mis_a_jour": "2026-12-01T17:32",
  "arrete_au": "2026-12-01",
  "version_provisoire": false,
  "config": {
@@ -69,8 +69,8 @@
   "lectures": []
  },
  "nb": {
-  "evenements": 137,
-  "sources": 168
+  "evenements": 141,
+  "sources": 171
  },
  "evenements": [
   {
@@ -1710,6 +1710,26 @@
    "majeur": true
   },
   {
+   "id": "2024-05-15_cessions-dirigeants",
+   "date": "2024-05-15",
+   "date_affichee": "avr.-mai 2024",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Avril-mai 2024 : le directeur financier et le PDG déclarent la cession de 64 200 actions",
+   "texte": "Déclarations à l'AMF : Thierry Lemaitre, directeur financier, cède 43 200 actions du 8 avril au 14 mai 2024, à des prix moyens de 150,14 € à 161,50 € ; Thierry Gadou, président-directeur général, cède 6 000 actions le 9 avril (151,71 €) et 15 000 le 15 mai 2024 (158,20 €). Opérations réalisées sur Euronext Paris. Les déclarations sont établies sous la seule responsabilité des déclarants ; elles n'indiquent pas le motif des cessions.",
+   "sources": [
+    "S170"
+   ],
+   "sources_libelle": [
+    "AMF (BDIF), déclarations des dirigeants, avril-mai 2024"
+   ],
+   "engagements": [],
+   "liens": [],
+   "majeur": false
+  },
+  {
    "id": "2024-05-24_shadowfall",
    "date": "2024-05-24",
    "date_affichee": "24 mai 2024",
@@ -2243,7 +2263,7 @@
     "S047"
    ],
    "sources_libelle": [
-    "Vusion (newsroom), 22/05/2025 : Co-op",
+    "CP VusionGroup du 22/05/2025, 17h40",
     "Easybourse, 23/05/2025 : « VusionGroup: contrat majeur avec Co-op au Royaume-Uni »"
    ],
    "engagements": [
@@ -2288,6 +2308,28 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2025-06-04_cessions-dirigeants",
+   "date": "2025-06-04",
+   "date_affichee": "févr. et juin 2025",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Février et juin 2025 : trois dirigeants déclarent la cession de 29 018 actions",
+   "texte": "Déclarations à l'AMF : Philippe Bottine, directeur général adjoint et dirigeant de la filiale américaine, cède 19 018 actions le 28 février 2025 (205,21 €) ; Thierry Gadou, président-directeur général, cède 7 000 actions du 2 au 4 juin 2025 (223,97 € à 234,15 €) ; Thierry Lemaitre, directeur financier, cède 3 000 actions le 4 juin 2025 (235,20 €). Opérations réalisées sur Euronext Paris, reprises dans l'état récapitulatif du document d'enregistrement universel 2025. Les déclarations n'indiquent pas le motif des cessions.",
+   "sources": [
+    "S171",
+    "S077"
+   ],
+   "sources_libelle": [
+    "AMF (BDIF), déclarations des dirigeants, février et juin 2025",
+    "Document d'enregistrement universel 2025, § 3.1.5"
+   ],
+   "engagements": [],
+   "liens": [],
+   "majeur": false
   },
   {
    "id": "2025-06-12_carrefour-villabe",
@@ -2765,6 +2807,58 @@
    "majeur": false
   },
   {
+   "id": "2025-12-31_provisions-qualite",
+   "date": "2025-12-31",
+   "date_affichee": "31 déc. 2025",
+   "revele_le": "2026-04-24",
+   "sujets": [
+    "res",
+    "produit"
+   ],
+   "statut": "doc",
+   "titre": "Comptes 2025 : 26,9 M€ dotés aux provisions pour risques, « essentiellement » pour des problèmes qualité",
+   "texte": "Note 10 des comptes consolidés 2025 : les « autres provisions pour risques » passent de 11,7 M€ à 31,9 M€ (dotation de 26,9 M€, reprises utilisées de 5,7 M€, non utilisées de 0,7 M€). Elles « concernent essentiellement des problèmes qualité identifiés au cours de l'exercice et des précédents exercices et liés à des lancements de nouveaux produits commercialisés ces dernières années ». La même ligne s'élevait à 0,3 M€ fin 2021 (litiges prud'homaux), 9,6 M€ fin 2023 (dotation de 7,9 M€) et 11,7 M€ fin 2024 ; elle atteint 33,5 M€ au 30/06/2026. Le document 2023 ajoutait : « Les causes ont été traitées et le Groupe n'anticipe pas de nouveaux problèmes de qualité sur ces produits. » ; cette phrase ne figure plus dans les documents 2024 et 2025. Les notes n'indiquent ni les produits ni les clients concernés. Les provisions pour garantie sont une ligne distincte (3,2 M€ fin 2025).",
+   "sources": [
+    "S077",
+    "S168",
+    "S169",
+    "S167",
+    "S078"
+   ],
+   "sources_libelle": [
+    "Document d'enregistrement universel 2025, note 10",
+    "Document d'enregistrement universel 2023, note 10",
+    "Document d'enregistrement universel 2024, note 10",
+    "Rapport annuel 2021, note 10",
+    "Rapport financier semestriel 2026, note 10"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2025-12-31",
+      "cloture": 204.2,
+      "volume": 5959,
+      "variation_pct": -0.1,
+      "volume_vs_moy20": 0.3
+     },
+     {
+      "role": "suivante",
+      "date": "2026-01-02",
+      "cloture": 209.0,
+      "volume": 15306,
+      "variation_pct": 2.4,
+      "volume_vs_moy20": 0.9
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
    "id": "2026-01-07_vusion",
    "date": "2026-01-07",
    "date_affichee": "7 janv. 2026",
@@ -3052,6 +3146,48 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2026-02-23_nantissement-pdg",
+   "date": "2026-02-23",
+   "date_affichee": "23 févr. 2026",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le PDG déclare le nantissement de 15 065 actions",
+   "texte": "Thierry Gadou, président-directeur général, déclare à l'AMF un nantissement de 15 065 actions Vusion, hors plateforme de négociation, avec le commentaire : « Nantissement d'actions en garantie d'un prêt non tiré à date ». La déclaration n'indique ni le prêteur, ni le montant, ni l'objet du prêt.",
+   "sources": [
+    "S172"
+   ],
+   "sources_libelle": [
+    "AMF (BDIF), déclaration n° 2026DD1104094"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-02-23",
+      "cloture": 117.3,
+      "volume": 99198,
+      "variation_pct": -3.9,
+      "volume_vs_moy20": 1.0
+     },
+     {
+      "role": "suivante",
+      "date": "2026-02-24",
+      "cloture": 122.2,
+      "volume": 85604,
+      "variation_pct": 4.2,
+      "volume_vs_moy20": 0.8
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2026-02-24_lt-esway",
@@ -8093,11 +8229,11 @@
   {
    "id": "S165",
    "date_source": "2025-05-22",
-   "type": "CP newsroom",
-   "reference": "Vusion (newsroom), 22/05/2025 : « Co-op partners with VusionGroup to roll-out smart electronic shelf labels across its stores »",
-   "url": "https://www.vusion.com/newsroom/co-op-partners-vusiongroup-roll-out-smart-electronic-shelf-labels-across-stores/",
+   "type": "CP",
+   "reference": "CP VusionGroup du 22/05/2025, 17h40 : partenariat avec The Co-operative Group (Co-op) pour équiper ses magasins d'étiquettes électroniques",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2025/05/FCACT074511_20250522.pdf",
    "archive": "reference",
-   "note": "Texte intégral non archivé (extraits relevés en ligne le 01/12/2026). Une diffusion par Actusnews est signalée par un agrégateur (webdisclosure.com) : canal réglementé à confirmer dans l'archive DILA."
+   "note": "Canal réglementé confirmé le 01/12/2026 (archive DILA/AMF, diffuseur Actusnews). Texte intégral non archivé ; version anglaise sur le site de la société."
   },
   {
    "id": "S166",
@@ -8137,6 +8273,36 @@
    "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/367/8888/01/FC367580774_20250430.zip",
    "archive": "extrait",
    "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S170",
+   "date_source": "2024-05-17",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclarations des dirigeants n° 2024DD959807, 959809, 959810, 965626, 965629, 966121 et 966392 (cessions d'avril et mai 2024)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2024/2024DD966392/34BAD2DA04411E9BF38CDDE8ECE2BBBC779E2E80E71F4D98358DC7C83985B497.pdf",
+   "archive": "integral",
+   "note": "Sept déclarations ; l'adresse est celle de la dernière, les autres figurent dans le texte archivé. Lues sur les PDF de l'AMF le 01/12/2026.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S171",
+   "date_source": "2025-06-10",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclarations des dirigeants n° 2025DD1023241, 1041172, 1041174, 1041731 et 1041985 (cessions de février et juin 2025)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2025/2025DD1041985/011CFEA84139C6343CC396E590075E93C7E6E32FFB46F9744922249CACA6768F.pdf",
+   "archive": "integral",
+   "note": "Cinq déclarations ; l'adresse est celle de l'une d'elles, les autres figurent dans le texte archivé. Lues sur les PDF de l'AMF le 01/12/2026.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S172",
+   "date_source": "2026-03-30",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclaration des dirigeants n° 2026DD1104094 (nantissement du 23/02/2026)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026DD1104094/FBD73E1E3039283FC18BF15608DCB0BE33C3A8C2A46FBE65F3D118A8849A6D30.pdf",
+   "archive": "integral",
+   "note": "Lue sur le PDF de l'AMF le 01/12/2026 ; date de la source = date de publication sur la BDIF.",
    "texte_archive": "sources_textes.json"
   }
  ],
