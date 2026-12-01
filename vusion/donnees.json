@@ -21,16 +21,16 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-11-18",
- "mis_a_jour": "2026-11-18T19:30",
- "arrete_au": "2026-11-18",
+ "genere_le": "2026-12-01",
+ "mis_a_jour": "2026-12-01T17:22",
+ "arrete_au": "2026-12-01",
  "version_provisoire": false,
  "config": {
   "code": "vusion",
   "nom": "VusionGroup",
   "intro": "Chronologie des communiqués, registres, articles de presse et déclarations publiques des dirigeants, de 2021 aux échéances annoncées. Chaque ligne porte une date et une source ; chaque source est consultable. Les engagements datés sont suivis jusqu'à leur échéance. Les sources « CP » sont les communiqués diffusés par le canal réglementé (Actusnews, déposés à l'AMF) ; « CP newsroom », les annonces publiées seulement sur le site ou les fils commerciaux de la société ; « CP tiers », les communiqués d'un client ou d'un partenaire.",
   "note_exercice": "Exercice fiscal sur l'année civile.",
-  "avertissement": "Plusieurs échéances tombent dans les semaines qui viennent, dont le chiffre d'affaires du 3e trimestre (20/10/2026) et le Capital Markets Day du 18/11/2026 : la frise sera mise à jour après chacune.",
+  "avertissement": "Prochaines échéances : document d'offre sur Pricer (vers le 07/12/2026), fin de la période d'acceptation (vers le 05/01/2027), puis chiffre d'affaires annuel 2026 : la frise sera mise à jour après chacune.",
   "contact": "picard_bourse@proton.me",
   "sujets": {
    "contrats": {
@@ -69,8 +69,8 @@
   "lectures": []
  },
  "nb": {
-  "evenements": 135,
-  "sources": 162
+  "evenements": 137,
+  "sources": 168
  },
  "evenements": [
   {
@@ -2230,18 +2230,20 @@
   },
   {
    "id": "2025-05-23_coop",
-   "date": "2025-05-23",
-   "date_affichee": "23 mai 2025",
+   "date": "2025-05-22",
+   "date_affichee": "22 mai 2025",
    "sujets": [
     "contrats"
    ],
    "statut": "doc",
-   "titre": "Co-op (Royaume-Uni) : environ 2 400 magasins",
-   "texte": "Selon la presse : environ 1 500 magasins d'ici fin 2025 et tous les magasins d'ici fin 2026.",
+   "titre": "Co-op (Royaume-Uni) : étiquettes électroniques dans près de 2 400 magasins",
+   "texte": "Vusion et The Co-operative Group annoncent le remplacement des étiquettes papier par des étiquettes électroniques dans les près de 2 400 magasins de l'enseigne ; le communiqué présente l'opération comme « the largest single-retailer roll out of electronic shelf edge labels in the UK and Ireland ». Selon la presse : environ 1 500 magasins d'ici fin 2025 et tous les magasins d'ici fin 2026. Le communiqué ne donne pas de montant.",
    "sources": [
+    "S165",
     "S047"
    ],
    "sources_libelle": [
+    "Vusion (newsroom), 22/05/2025 : Co-op",
     "Easybourse, 23/05/2025 : « VusionGroup: contrat majeur avec Co-op au Royaume-Uni »"
    ],
    "engagements": [
@@ -2269,19 +2271,19 @@
     "seances": [
      {
       "role": "jour",
+      "date": "2025-05-22",
+      "cloture": 198.5,
+      "volume": 39845,
+      "variation_pct": 0.6,
+      "volume_vs_moy20": 1.0
+     },
+     {
+      "role": "suivante",
       "date": "2025-05-23",
       "cloture": 217.0,
       "volume": 109500,
       "variation_pct": 9.3,
       "volume_vs_moy20": 2.7
-     },
-     {
-      "role": "suivante",
-      "date": "2025-05-26",
-      "cloture": 220.2,
-      "volume": 35372,
-      "variation_pct": 1.5,
-      "volume_vs_moy20": 0.8
      }
     ]
    },
@@ -5974,9 +5976,39 @@
      "statut": "todo",
      "statue_par": null,
      "note": ""
+    },
+    {
+     "id": "2026-11-17_offre-pricer#e3",
+     "texte": "Début du règlement de l'offre : « Commencement of settlement 12 January 2027 » (calendrier indicatif)",
+     "echeance": "2027-01-12",
+     "statut": "todo",
+     "statue_par": null,
+     "note": ""
     }
    ],
    "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-17",
+      "cloture": 151.8,
+      "volume": 71387,
+      "variation_pct": -4.0,
+      "volume_vs_moy20": 1.2
+     },
+     {
+      "role": "suivante",
+      "date": "2026-11-18",
+      "cloture": 142.9,
+      "volume": 200482,
+      "variation_pct": -5.9,
+      "volume_vs_moy20": 3.3
+     }
+    ]
+   },
    "majeur": true
   },
   {
@@ -6094,6 +6126,28 @@
      "cible": "2026-11-17_offre-pricer"
     }
    ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-18",
+      "cloture": 142.9,
+      "volume": 200482,
+      "variation_pct": -5.9,
+      "volume_vs_moy20": 3.3
+     },
+     {
+      "role": "suivante",
+      "date": "2026-11-19",
+      "cloture": 146.0,
+      "volume": 85539,
+      "variation_pct": 2.2,
+      "volume_vs_moy20": 1.4
+     }
+    ]
+   },
    "majeur": true
   },
   {
@@ -6133,6 +6187,28 @@
      "cible": "2026-10-20_ca-t3-2026"
     }
    ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-18",
+      "cloture": 142.9,
+      "volume": 200482,
+      "variation_pct": -5.9,
+      "volume_vs_moy20": 3.3
+     },
+     {
+      "role": "suivante",
+      "date": "2026-11-19",
+      "cloture": 146.0,
+      "volume": 85539,
+      "variation_pct": 2.2,
+      "volume_vs_moy20": 1.4
+     }
+    ]
+   },
    "majeur": true
   },
   {
@@ -6150,6 +6226,98 @@
    ],
    "sources_libelle": [
     "CP Vusion du 18/11/2026, 7h30"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-18",
+      "cloture": 142.9,
+      "volume": 200482,
+      "variation_pct": -5.9,
+      "volume_vs_moy20": 3.3
+     },
+     {
+      "role": "suivante",
+      "date": "2026-11-19",
+      "cloture": 146.0,
+      "volume": 85539,
+      "variation_pct": 2.2,
+      "volume_vs_moy20": 1.4
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
+   "id": "2026-11-18_pricer-actionnaire-oppose",
+   "date": "2026-11-18",
+   "date_affichee": "18 nov. 2026",
+   "sujets": [
+    "autre"
+   ],
+   "statut": "doc",
+   "titre": "Pricer : le deuxième actionnaire déclare refuser l'offre à 6 SEK",
+   "texte": "Selon la presse économique suédoise, le deuxième actionnaire de Pricer (11,27 % du capital et 11,26 % des droits de vote selon le service Holdings) déclare avoir refusé l'offre de Vusion et juge qu'un prix d'« au moins 8 couronnes par action » aurait été plus raisonnable. L'article relève qu'une telle participation empêche d'atteindre le seuil de 90 % ; le communiqué de Vusion du 17/11 prévoit que Vusion peut renoncer à cette condition. Aucune réaction de Vusion trouvée.",
+   "sources": [
+    "S166",
+    "S159"
+   ],
+   "sources_libelle": [
+    "Börsvärlden (Finwire), 18/11/2026, d'après Dagens industri",
+    "CP VusionGroup du 17/11/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-17_offre-pricer"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-18",
+      "cloture": 142.9,
+      "volume": 200482,
+      "variation_pct": -5.9,
+      "volume_vs_moy20": 3.3
+     },
+     {
+      "role": "suivante",
+      "date": "2026-11-19",
+      "cloture": 146.0,
+      "volume": 85539,
+      "variation_pct": 2.2,
+      "volume_vs_moy20": 1.4
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
+   "id": "2026-11-30_auchan-accenture",
+   "date": "2026-11-30",
+   "date_affichee": "30 nov. 2026",
+   "sujets": [
+    "contrats",
+    "produit"
+   ],
+   "statut": "doc",
+   "titre": "Auchan Bordeaux-Bouliac : plus de 75 000 étiquettes, 8 500 rails et 700 capteurs, avec Accenture",
+   "texte": "Auchan Retail, Accenture et Vusion présentent le dispositif de l'hypermarché de Bordeaux-Bouliac, « inauguré le 24 novembre dernier » : « plus de 75 000 étiquettes électroniques, plus de 8 500 rails intelligents et de 700 capteurs Vusion ». Accenture et Auchan y exploitent ces données avec la plateforme « Intelligent Store Brain » (alertes de rupture, localisation des produits par étiquettes qui s'allument). Le communiqué porte sur ce magasin, qualifié d'« hypermarché laboratoire » ; il ne donne ni montant ni calendrier pour d'autres magasins. Diffusé par le canal réglementé, classé « Informations privilégiées » dans le dépôt à l'AMF.",
+   "sources": [
+    "S164"
+   ],
+   "sources_libelle": [
+    "CP VusionGroup du 30/11/2026, 8h00"
    ],
    "engagements": [],
    "liens": [],
@@ -6185,9 +6353,12 @@
   {
    "sujet": "usa",
    "question": "Quel poids pèse Walmart dans le chiffre d'affaires ?",
-   "etat": "Le document d'enregistrement universel 2025 indique que les dix premiers clients font environ 85 % du CA 2025, sans donner la part du premier. Les estimations d'analystes divergent : environ 35 % du CA 2024 et plus de 53 % en 2026 selon Exane (Agefi). Selon BFM Bourse, les États-Unis « représentent 70% de l'activité du groupe ». AlphaValue l'estime à 77 % des ventes IFRS du S1 2026 (Option Finance, 31/07/2026).",
+   "etat": "Les rapports annuels donnent la part des dix premiers clients : près de 43 % du chiffre d'affaires en 2021, plus de 68 % en 2023, environ 76 % en 2024, environ 85 % en 2025. La part du premier client (non nommé) est indiquée pour 2021 (environ 14 %) et ne l'est plus dans les rapports 2023, 2024 et 2025. Les notes aux comptes présentent un seul secteur opérationnel et ne détaillent pas le chiffre d'affaires par client ; la zone « Asie et Amériques » représente 72 % du chiffre d'affaires 2025 (1 057,4 M€ sur 1 472,0 M€). Les estimations d'analystes divergent : environ 35 % du CA 2024 et plus de 53 % en 2026 selon Exane (Agefi). Selon BFM Bourse, les États-Unis « représentent 70% de l'activité du groupe ». AlphaValue l'estime à 77 % des ventes IFRS du S1 2026 (Option Finance, 31/07/2026).",
    "attendu": "La part du premier client dans le CA (comptes annuels, information sectorielle).",
    "sources": [
+    "S167",
+    "S168",
+    "S169",
     "S077",
     "S069",
     "S060",
@@ -6213,8 +6384,13 @@
   {
    "sujet": "vad",
    "question": "Quelle suite pour la plainte déposée au Parquet national financier en 2023 ?",
-   "etat": "Plainte déposée le 07/07/2023 et AMF notifiée ; aucune information publique sur l'issue n'est retrouvée.",
-   "attendu": "Une communication de la société, de l'AMF ou du PNF."
+   "etat": "Plainte déposée le 07/07/2023 et AMF notifiée. Le document d'enregistrement universel 2024 précise les chefs de la plainte (« diffusion d'informations fausses ou trompeuses, manipulation de cours, réalisation et recommandation d'une opération d'initié ») ; celui de 2025 ne mentionne plus la plainte. Aucune information publique sur l'issue n'est retrouvée.",
+   "attendu": "Une communication de la société, de l'AMF ou du PNF.",
+   "sources": [
+    "S029",
+    "S169",
+    "S077"
+   ]
   },
   {
    "sujet": "gouv",
@@ -7900,6 +8076,65 @@
    "type": "CP",
    "reference": "Présentation du Capital Markets Day du 18/11/2026 : « Vusion 2030 » (169 diapositives, en anglais)",
    "url": "",
+   "archive": "extrait",
+   "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S164",
+   "date_source": "2026-11-30",
+   "type": "CP",
+   "reference": "CP VusionGroup du 30/11/2026 : « Auchan Retail, Accenture et Vusion réinventent le quotidien en magasin grâce à l'intelligence artificielle » (Informations privilégiées)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/11/FCACT082469_20261130.pdf",
+   "archive": "integral",
+   "note": "Relevé automatiquement par la veille AMF le 01/12/2026 (API info-financière, DILA/AMF). PDF : textes/pdf/AMF_2026-11-30_FCACT082469_20261130.pdf ; texte : textes/S164.txt. Diffuseur : ACT.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S165",
+   "date_source": "2025-05-22",
+   "type": "CP newsroom",
+   "reference": "Vusion (newsroom), 22/05/2025 : « Co-op partners with VusionGroup to roll-out smart electronic shelf labels across its stores »",
+   "url": "https://www.vusion.com/newsroom/co-op-partners-vusiongroup-roll-out-smart-electronic-shelf-labels-across-stores/",
+   "archive": "reference",
+   "note": "Texte intégral non archivé (extraits relevés en ligne le 01/12/2026). Une diffusion par Actusnews est signalée par un agrégateur (webdisclosure.com) : canal réglementé à confirmer dans l'archive DILA."
+  },
+  {
+   "id": "S166",
+   "date_source": "2026-11-18",
+   "type": "presse",
+   "reference": "Börsvärlden (Finwire), 18/11/2026, d'après Dagens industri : le deuxième actionnaire de Pricer refuse l'offre de Vusion",
+   "url": "https://borsvarlden.com/artiklar/di-pricers-storagare-goran-sundholm-tackar-nej-till-vusions-uppkopsbud",
+   "archive": "extrait",
+   "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S167",
+   "date_source": "2022-05-04",
+   "type": "rapport",
+   "reference": "SES-imagotag : rapport annuel 2021 (format ESEF, déposé le 04/05/2022)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2022/05/FCACT059911_20220504.zip",
+   "archive": "extrait",
+   "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S168",
+   "date_source": "2024-05-03",
+   "type": "rapport",
+   "reference": "VusionGroup : document d'enregistrement universel 2023 (format ESEF, déposé le 03/05/2024)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/367/8888/01/FC367529705_20240503.zip",
+   "archive": "extrait",
+   "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S169",
+   "date_source": "2025-04-30",
+   "type": "rapport",
+   "reference": "VusionGroup : document d'enregistrement universel 2024 (format ESEF, déposé le 30/04/2025)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/367/8888/01/FC367580774_20250430.zip",
    "archive": "extrait",
    "note": "",
    "texte_archive": "sources_textes.json"
@@ -9928,7 +10163,16 @@
    "2026-11-11",
    "2026-11-12",
    "2026-11-13",
-   "2026-11-16"
+   "2026-11-16",
+   "2026-11-17",
+   "2026-11-18",
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27"
   ],
   "cloture": [
    35.8,
@@ -11435,7 +11679,16 @@
    146.8,
    150.0,
    150.0,
-   158.1
+   158.1,
+   151.8,
+   142.9,
+   146.0,
+   144.0,
+   150.7,
+   145.8,
+   147.1,
+   158.5,
+   155.1
   ],
   "volume": [
    14641,
@@ -12942,7 +13195,16 @@
    46093,
    51610,
    37377,
-   108455
+   108455,
+   71387,
+   200482,
+   85539,
+   72358,
+   50868,
+   37490,
+   42208,
+   93077,
+   38434
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
