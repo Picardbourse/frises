@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-01",
- "mis_a_jour": "2026-12-01T17:32",
+ "mis_a_jour": "2026-12-01T17:39",
  "arrete_au": "2026-12-01",
  "version_provisoire": false,
  "config": {
@@ -70,7 +70,7 @@
  },
  "nb": {
   "evenements": 141,
-  "sources": 171
+  "sources": 172
  },
  "evenements": [
   {
@@ -2817,11 +2817,12 @@
    ],
    "statut": "doc",
    "titre": "Comptes 2025 : 26,9 M€ dotés aux provisions pour risques, « essentiellement » pour des problèmes qualité",
-   "texte": "Note 10 des comptes consolidés 2025 : les « autres provisions pour risques » passent de 11,7 M€ à 31,9 M€ (dotation de 26,9 M€, reprises utilisées de 5,7 M€, non utilisées de 0,7 M€). Elles « concernent essentiellement des problèmes qualité identifiés au cours de l'exercice et des précédents exercices et liés à des lancements de nouveaux produits commercialisés ces dernières années ». La même ligne s'élevait à 0,3 M€ fin 2021 (litiges prud'homaux), 9,6 M€ fin 2023 (dotation de 7,9 M€) et 11,7 M€ fin 2024 ; elle atteint 33,5 M€ au 30/06/2026. Le document 2023 ajoutait : « Les causes ont été traitées et le Groupe n'anticipe pas de nouveaux problèmes de qualité sur ces produits. » ; cette phrase ne figure plus dans les documents 2024 et 2025. Les notes n'indiquent ni les produits ni les clients concernés. Les provisions pour garantie sont une ligne distincte (3,2 M€ fin 2025).",
+   "texte": "Note 10 des comptes consolidés 2025 : les « autres provisions pour risques » passent de 11,7 M€ à 31,9 M€ (dotation de 26,9 M€, reprises utilisées de 5,7 M€, non utilisées de 0,7 M€). Elles « concernent essentiellement des problèmes qualité identifiés au cours de l'exercice et des précédents exercices et liés à des lancements de nouveaux produits commercialisés ces dernières années ». La même ligne s'élevait à 0,3 M€ fin 2021 (litiges prud'homaux), 1,0 M€ fin 2022, 9,6 M€ fin 2023 (dotation de 7,9 M€) et 11,7 M€ fin 2024 ; elle atteint 33,5 M€ au 30/06/2026. Le document 2023 ajoutait : « Les causes ont été traitées et le Groupe n'anticipe pas de nouveaux problèmes de qualité sur ces produits. » ; cette phrase ne figure plus dans les documents 2024 et 2025. Les notes n'indiquent ni les produits ni les clients concernés. Les provisions pour garantie sont une ligne distincte (3,2 M€ fin 2025).",
    "sources": [
     "S077",
     "S168",
     "S169",
+    "S173",
     "S167",
     "S078"
    ],
@@ -2829,6 +2830,7 @@
     "Document d'enregistrement universel 2025, note 10",
     "Document d'enregistrement universel 2023, note 10",
     "Document d'enregistrement universel 2024, note 10",
+    "Document d'enregistrement universel 2022, note 10",
     "Rapport annuel 2021, note 10",
     "Rapport financier semestriel 2026, note 10"
    ],
@@ -6489,10 +6491,11 @@
   {
    "sujet": "usa",
    "question": "Quel poids pèse Walmart dans le chiffre d'affaires ?",
-   "etat": "Les rapports annuels donnent la part des dix premiers clients : près de 43 % du chiffre d'affaires en 2021, plus de 68 % en 2023, environ 76 % en 2024, environ 85 % en 2025. La part du premier client (non nommé) est indiquée pour 2021 (environ 14 %) et ne l'est plus dans les rapports 2023, 2024 et 2025. Les notes aux comptes présentent un seul secteur opérationnel et ne détaillent pas le chiffre d'affaires par client ; la zone « Asie et Amériques » représente 72 % du chiffre d'affaires 2025 (1 057,4 M€ sur 1 472,0 M€). Les estimations d'analystes divergent : environ 35 % du CA 2024 et plus de 53 % en 2026 selon Exane (Agefi). Selon BFM Bourse, les États-Unis « représentent 70% de l'activité du groupe ». AlphaValue l'estime à 77 % des ventes IFRS du S1 2026 (Option Finance, 31/07/2026).",
+   "etat": "Les rapports annuels donnent la part des dix premiers clients : près de 43 % du chiffre d'affaires en 2021, près de 62 % en 2022, plus de 68 % en 2023, environ 76 % en 2024, environ 85 % en 2025. La part du premier client (non nommé) est indiquée pour 2021 (environ 14 %) et 2022 (environ 34 %) et ne l'est plus dans les rapports 2023, 2024 et 2025. Les notes aux comptes présentent un seul secteur opérationnel et ne détaillent pas le chiffre d'affaires par client ; la zone « Asie et Amériques » représente 72 % du chiffre d'affaires 2025 (1 057,4 M€ sur 1 472,0 M€). Les estimations d'analystes divergent : environ 35 % du CA 2024 et plus de 53 % en 2026 selon Exane (Agefi). Selon BFM Bourse, les États-Unis « représentent 70% de l'activité du groupe ». AlphaValue l'estime à 77 % des ventes IFRS du S1 2026 (Option Finance, 31/07/2026).",
    "attendu": "La part du premier client dans le CA (comptes annuels, information sectorielle).",
    "sources": [
     "S167",
+    "S173",
     "S168",
     "S169",
     "S077",
@@ -8303,6 +8306,16 @@
    "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026DD1104094/FBD73E1E3039283FC18BF15608DCB0BE33C3A8C2A46FBE65F3D118A8849A6D30.pdf",
    "archive": "integral",
    "note": "Lue sur le PDF de l'AMF le 01/12/2026 ; date de la source = date de publication sur la BDIF.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S173",
+   "date_source": "2023-05-03",
+   "type": "rapport",
+   "reference": "SES-imagotag : document d'enregistrement universel 2022 (format ESEF, déposé le 03/05/2023)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/367/8888/01/FC367482475_20230503.zip",
+   "archive": "extrait",
+   "note": "",
    "texte_archive": "sources_textes.json"
   }
  ],
