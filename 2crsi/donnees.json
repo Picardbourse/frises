@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-01",
- "mis_a_jour": "2026-12-01T07:16",
+ "mis_a_jour": "2026-12-01T07:48",
  "arrete_au": "2026-12-01",
  "version_provisoire": false,
  "config": {
@@ -707,7 +707,7 @@
    ],
    "statut": "doc",
    "titre": "Avis de réunion : le conseil propose Mazars comme co-commissaire aux comptes en remplacement d'EY ; la résolution ne figure plus dans l'avis d'octobre",
-   "texte": "L'avis de réunion publié au BALO le 26/07/2023 pour l'assemblée du 31/08/2023 contient une cinquième résolution : « Sur proposition du Conseil d'administration, l'Assemblée Générale nomme Mazars en remplacement du cabinet Ernst & Young Audit, dont le mandat arrive à échéance à l'issue de la présente assemblée, aux fonctions de co-commissaire aux comptes titulaire pour une durée de six exercices ». Le 16/08/2023, un avis d'ajournement indique que l'assemblée « a été ajournée sine die par la Société » ; le communiqué du 11/08/2023 l'explique par la vente de la branche distribution, « qui a perturbé les processus de clôture et d'audit des comptes du Groupe ». L'avis préalable du 25/10/2023 pour l'assemblée du 30/11/2023 compte 21 résolutions, comme celui de juillet ; la nomination de Mazars n'y figure plus, ni aucune autre résolution sur les commissaires aux comptes (recherche de mots). Aucune pièce lue n'en donne la raison. Les rapports sur les comptes des deux exercices suivants sont signés par un seul commissaire aux comptes. Les citations des avis viennent du jeu de données ouvert du BALO (DILA) ; les PDF du Journal officiel n'ont pas été ouverts.",
+   "texte": "L'avis de réunion publié au BALO le 26/07/2023 pour l'assemblée du 31/08/2023 contient une cinquième résolution : « Sur proposition du Conseil d'administration, l'Assemblée Générale nomme Mazars en remplacement du cabinet Ernst & Young Audit, dont le mandat arrive à échéance à l'issue de la présente assemblée, aux fonctions de co-commissaire aux comptes titulaire pour une durée de six exercices ». Le 16/08/2023, un avis d'ajournement indique que l'assemblée « a été ajournée sine die par la Société » ; le communiqué du 11/08/2023 l'explique par la vente de la branche distribution, « qui a perturbé les processus de clôture et d'audit des comptes du Groupe ». L'avis préalable du 25/10/2023 pour l'assemblée du 30/11/2023 compte 21 résolutions, comme celui de juillet ; la nomination de Mazars n'y figure plus, ni aucune autre résolution sur les commissaires aux comptes (recherche de mots). Aucune pièce lue n'en donne la raison. Les rapports sur les comptes des deux exercices suivants sont signés par un seul commissaire aux comptes. L'ordre du jour et l'intitulé de la cinquième résolution ont été vérifiés sur le PDF du Journal officiel du 26/07/2023, et l'absence du nom du cabinet sur celui du 25/10/2023 (lecture par programme le 01/12/2026) ; le texte complet de la résolution cité ici vient du jeu de données ouvert du BALO (DILA).",
    "sources": [
     "S310",
     "S311",
@@ -13406,7 +13406,7 @@
    "reference": "BALO n° 89 du 26/07/2023, affaire n° 2303433 : 2CRSi, avis de réunion de l'assemblée générale mixte convoquée pour le 31/08/2023 (cinquième résolution : nomination de Mazars comme co-commissaire aux comptes titulaire)",
    "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2023/0726/202307262303433.pdf",
    "archive": "integral",
-   "note": "Texte : textes/S310.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026) ; le PDF du Journal officiel n'a pas été ouvert.",
+   "note": "Texte : textes/S310.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026). PDF du Journal officiel lu par programme le 01/12/2026 depuis le navigateur du PC (620 953 octets, SHA-256 8f3f896b…a8d44d) : « Mazars » deux fois, ordre du jour (point 5) et intitulé de la cinquième résolution conformes ; corps de la résolution lu en partie seulement (texte encodé).",
    "texte_archive": "sources_textes.json"
   },
   {
@@ -13426,7 +13426,7 @@
    "reference": "BALO n° 128 du 25/10/2023, affaire n° 2304111 : 2CRSi, avis préalable de l'assemblée générale mixte du 30/11/2023 (21 résolutions)",
    "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2023/1025/202310252304111.pdf",
    "archive": "integral",
-   "note": "Texte : textes/S312.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026) ; PDF non ouvert. Recherche de mots : « Mazars », « Ernst », « Fiduciaire » et « co-commissaire » absents.",
+   "note": "Texte : textes/S312.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026). PDF du Journal officiel lu par programme le 01/12/2026 (621 987 octets, SHA-256 0186b537…eb326) : aucun « Mazars », « Ernst » ni « co-commissaire ». Recherche de mots : « Mazars », « Ernst », « Fiduciaire » et « co-commissaire » absents.",
    "texte_archive": "sources_textes.json"
   }
  ],
