@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-01",
- "mis_a_jour": "2026-12-01T11:30",
- "arrete_au": "2026-12-01",
+ "genere_le": "2026-12-03",
+ "mis_a_jour": "2026-12-03T21:01",
+ "arrete_au": "2026-12-03",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 216,
-  "sources": 301
+  "evenements": 217,
+  "sources": 303
  },
  "evenements": [
   {
@@ -9862,6 +9862,57 @@
      "cible": "2026-06-19_webinaire-commissaires"
     }
    ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-30",
+      "cloture": 19.52,
+      "volume": 686249,
+      "variation_pct": 6.4,
+      "volume_vs_moy20": 1.1
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-01",
+      "cloture": 21.04,
+      "volume": 480508,
+      "variation_pct": 7.8,
+      "volume_vs_moy20": 0.8
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-12-03_cgt-dumarey-cse",
+   "date": "2026-12-03",
+   "date_affichee": "3 déc. 2026 (CSE de novembre)",
+   "sujets": [
+    "aether"
+   ],
+   "statut": "decl",
+   "titre": "FR-SXB2 : selon la CGT Dumarey, la vente « si elle a lieu » serait actée au 31/12/2026 ; 2CRSi a installé des machines sur le site pour des prototypes",
+   "texte": "Tract de la CGT Dumarey Powerglide Strasbourg rapportant les propos de la direction au CSE de novembre 2026. « Selon la direction, la vente, si elle a lieu sera acté au 31 décembre 2026 dans l'attente du feu vert du Port du Rhin qui est propriétaire de la concession/terrain mais aussi des mises aux normes obligatoires. » « L'entreprise 2CRSI du consortium ÆTHER (fabricant de serveurs pour data-centre) a installé ses machines au STC afin de démarrer des prototypes. » Dumarey « restera locataire sur une partie du site jusqu'au 30 juin 2027, le temps de débarrasser tous les parcs machines et autres ». Le tract indique aussi une trésorerie de l'usine de 1,1 M€ en novembre. Information de source syndicale ; ni 2CRSi ni Aether Infrastructures n'ont communiqué sur ces points. Le tract ne précise pas à quel titre 2CRSi occupe ces locaux.",
+   "sources": [
+    "S314"
+   ],
+   "sources_libelle": [
+    "Tract CGT Dumarey Powerglide Strasbourg, CSE de novembre 2026 (Facebook, 03/12/2026)"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-10-09_sxb2-promesse"
+    },
+    {
+     "type": "precise",
+     "cible": "2026-10-16_premier-badge-dumarey"
+    }
+   ],
    "majeur": false
   },
   {
@@ -13570,6 +13621,26 @@
    "archive": "integral",
    "note": "Texte : textes/S312.txt, tiré du jeu de données ouvert « balo » de la DILA (relevé du 30/11/2026). PDF du Journal officiel lu par programme le 01/12/2026 (621 987 octets, SHA-256 0186b537…eb326) : aucun « Mazars », « Ernst » ni « co-commissaire ». Recherche de mots : « Mazars », « Ernst », « Fiduciaire » et « co-commissaire » absents.",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S313",
+   "date_source": "2026-12-02",
+   "type": "officiel",
+   "reference": "BALO n° 144 du 02/12/2026, affaire n° 2604353 : 2CRSi, avis de convocation de l'assemblée générale mixte du 17/12/2026, valant avis rectificatif de l'avis de réunion du 11/11/2026 (24 résolutions)",
+   "url": "https://www.journal-officiel.gouv.fr/telechargements/BALO/pdf/2026/1202/202612022604353.pdf",
+   "archive": "integral",
+   "note": "Texte : textes/S313.txt, extrait du PDF transmis par l'utilisateur le 02/12/2026 (486,2 Ko, SHA-256 f19de5b1…f8486) ; PDF dans textes/pdf/. Adresse construite sur le modèle des autres avis, non ouverte.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S314",
+   "date_source": "2026-12-03",
+   "type": "CP tiers",
+   "reference": "CGT Dumarey Powerglide Strasbourg, tract « CSE du mois de novembre 2026 » publié sur Facebook le 03/12/2026",
+   "url": "https://www.facebook.com/share/p/1B7mnfmZTh/",
+   "archive": "integral",
+   "note": "Communication syndicale rapportant les propos de la direction de Dumarey au CSE de novembre 2026. Transcription : textes/S314.txt, d'après une capture d'écran transmise par l'utilisateur le 03/12/2026 (textes/pdf/) ; page Facebook non lue directement ; bas du tract non visible.",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -15473,7 +15544,11 @@
    "2026-11-24",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03"
   ],
   "cloture": [
    5.37,
@@ -16989,7 +17064,11 @@
    14.52,
    13.7,
    17.36,
-   18.35
+   18.35,
+   19.52,
+   21.04,
+   19.86,
+   20.14
   ],
   "volume": [
    217653,
@@ -18505,7 +18584,11 @@
    295190,
    413818,
    1210968,
-   861468
+   861468,
+   686249,
+   480508,
+   466955,
+   305593
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
