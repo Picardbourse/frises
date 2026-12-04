@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-03",
- "mis_a_jour": "2026-12-03T21:01",
- "arrete_au": "2026-12-03",
+ "genere_le": "2026-12-04",
+ "mis_a_jour": "2026-12-04T14:30",
+ "arrete_au": "2026-12-04",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 217,
-  "sources": 303
+  "evenements": 218,
+  "sources": 306
  },
  "evenements": [
   {
@@ -993,6 +993,31 @@
     ]
    },
    "majeur": false
+  },
+  {
+   "id": "2024-03-14_levee-12m",
+   "date": "2024-03-14",
+   "date_affichee": "13-14 mars 2024",
+   "sujets": [
+    "mkt",
+    "pl"
+   ],
+   "statut": "doc",
+   "titre": "Levée de fonds de 12 M€ : 3 260 870 actions nouvelles à 3,68 € (décote de 18,4 %), HAW souscrit par compensation de créances",
+   "texte": "Lancée le 13/03/2024 au soir, l'opération est close le 14/03 : 3 260 870 actions nouvelles, soit environ 17,1 % du capital avant l'opération, émises sans droit préférentiel de souscription au prix de 3,68 €, « correspondant à une décote de 18,4 % par rapport au cours de clôture » du 13/03 (4,51 €). 10,9 M€ sont placés auprès d'investisseurs qualifiés par construction accélérée d'un livre d'ordres et 1,1 M€ auprès de particuliers via PrimaryBid ; règlement-livraison le 18/03/2024. Objet : « augmenter ses ventes de serveurs pour l'intelligence artificielle (IA), en sécurisant ses approvisionnements de composants NVIDIA ». Alain Wilmouth souscrit 927 k€, « dont 650k€ par compensation de créances via sa holding HAW (Holding Alain Wilmouth) » et 277 k€ en numéraire en direct ; Michel Wilmouth, co-fondateur, souscrit 50 k€ « par compensation de créances ». HAW passe de 10 333 330 à 10 509 960 actions (47,1 % du capital, 56,2 % des droits de vote). Engagement de conservation de 270 jours des deux co-fondateurs. « Portzamparc – Groupe BNP Paribas et Gilbert Dupont – Groupe Société Générale sont intervenus en tant que Coordinateur globaux et Teneurs de livre Associés. »",
+   "sources": [
+    "S316",
+    "S315",
+    "S317"
+   ],
+   "sources_libelle": [
+    "CP du 14/03/2024",
+    "CP du 13/03/2024",
+    "Page de Portzamparc du 14/03/2024"
+   ],
+   "engagements": [],
+   "liens": [],
+   "majeur": true
   },
   {
    "id": "2024-03-21_distributeur-singapour",
@@ -13640,6 +13665,36 @@
    "url": "https://www.facebook.com/share/p/1B7mnfmZTh/",
    "archive": "integral",
    "note": "Communication syndicale rapportant les propos de la direction de Dumarey au CSE de novembre 2026. Transcription : textes/S314.txt, d'après une capture d'écran transmise par l'utilisateur le 03/12/2026 (textes/pdf/) ; page Facebook non lue directement ; bas du tract non visible.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S315",
+   "date_source": "2024-03-13",
+   "type": "CP",
+   "reference": "CP 2CRSi du 13/03/2024 : « 2CRSi annonce le lancement d'une levée de fonds de 8 à 12 millions d'euros pour accélérer sa croissance sur le marché des serveurs pour l'Intelligence Artificielle »",
+   "url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/EQS/2024/03/FCEQS005704_20240313.pdf",
+   "archive": "integral",
+   "note": "Dépôt DILA du 13/03/2024 à 17:04 UTC (FCEQS005704). Texte : textes/S315.txt, PDF dans textes/pdf/ (récupération du 04/12/2026).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S316",
+   "date_source": "2024-03-14",
+   "type": "CP",
+   "reference": "CP 2CRSi du 14/03/2024 : « 2CRSi annonce le large succès de sa levée de fonds d'un montant de 12 millions d'euros »",
+   "url": "https://fr.ftp.opendatasoft.com/datadila/INFOFI/EQS/2024/03/FCEQS005706_20240314.pdf",
+   "archive": "integral",
+   "note": "Dépôt DILA du 14/03/2024 à 07:01 UTC (FCEQS005706). Texte : textes/S316.txt, PDF dans textes/pdf/ (récupération du 04/12/2026).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S317",
+   "date_source": "2024-03-14",
+   "type": "CP newsroom",
+   "reference": "Portzamparc (Groupe BNP Paribas), page « 12m 2CRSi ABB », 14/03/2024",
+   "url": "https://portzamparc.bnpparibas.com/articles/12m-2crsi-abb",
+   "archive": "integral",
+   "note": "Page du site de Portzamparc, lue par résumé le 04/12/2026 ; texte intégral non archivé. Source tierce (intermédiaire de l'opération).",
    "texte_archive": "sources_textes.json"
   }
  ],
