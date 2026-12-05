@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-04",
- "mis_a_jour": "2026-12-04T14:30",
- "arrete_au": "2026-12-04",
+ "genere_le": "2026-12-05",
+ "mis_a_jour": "2026-12-05T07:47",
+ "arrete_au": "2026-12-05",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 218,
-  "sources": 306
+  "evenements": 219,
+  "sources": 307
  },
  "evenements": [
   {
@@ -900,6 +900,65 @@
       "volume": 542724,
       "variation_pct": 66.3,
       "volume_vs_moy20": 21.1
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
+   "id": "2023-12-19_rfs-consolidation-haw",
+   "date": "2023-12-19",
+   "date_affichee": "19 déc. 2023",
+   "sujets": [
+    "gouv",
+    "pl"
+   ],
+   "statut": "doc",
+   "titre": "Rapport semestriel au 31/08/2023 : fin de la consolidation IFRS, obligation de consolider attribuée à HAW, un seul commissaire aux comptes",
+   "texte": "Le rapport semestriel au 31/08/2023 (§ 2.3.4 « Évolution du reporting financier », p. 39-40) indique : « Le Groupe 2CRSi n'étant plus soumis à l'obligation de consolider depuis son passage sur Euronext Growth, 2CRSi abandonne la consolidation en IFRS. Eu égard à la réglementation française en vigueur, c'est la maison mère (HAW) qui a une obligation de consolidation. » Il ajoute : « 2CRSi veillera à mettre à disposition des actionnaires, au plus tard au moment de l'AG, les comptes consolidés du groupe HAW et à apporter des informations appropriées sur les différentes entités du groupe 2CRSi. » Et : « Toujours en conséquence de ce choix, 2CRSi n'aura plus besoin d'avoir 2 commissaires aux comptes (CAC). Le mandat de EY étant arrivé à son terme, SFR reste l'unique CAC de 2CRSi. Au niveau de HAW, EY et SFR continuent d'être les commissaires aux comptes. » La note sur les honoraires (p. 72) précise que les coûts d'audit liés à la consolidation « seront dorénavant portés par HAW ». Le communiqué du même jour ne reprend pas ces points. Les rapports annuels 2023-24 et 2024-25 présentent ensuite des comptes consolidés établis « de manière volontaire », sans mentionner HAW. Le projet de 8e résolution de l'AG du 17/12/2026 constate que les conditions de l'exemption d'établissement de comptes consolidés « ne sont pas réunies au titre des exercices clos le 30 juin 2024 et le 30 juin 2025 ».",
+   "sources": [
+    "S318",
+    "S308"
+   ],
+   "sources_libelle": [
+    "Rapport semestriel au 31/08/2023, p. 39-40 et 72",
+    "Projets de résolutions de l'AG du 17/12/2026 (8e résolution)"
+   ],
+   "engagements": [
+    {
+     "id": "2023-12-19_rfs-consolidation-haw#e1",
+     "texte": "Mettre à disposition des actionnaires, « au plus tard au moment de l'AG », les comptes consolidés du groupe HAW",
+     "echeance": "2024-12-19",
+     "statut": "nd",
+     "statue_par": null,
+     "note": "aucune pièce trouvée au 05/12/2026 : les pages de documents des AG du 19/12/2024 et du 18/12/2025 ne contiennent pas de comptes consolidés de HAW, et aucun compte de HAW n'est disponible au registre"
+    }
+   ],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-30_documents-ag"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2023-12-19",
+      "cloture": 2.05,
+      "volume": 60802,
+      "variation_pct": -3.8,
+      "volume_vs_moy20": 0.4
+     },
+     {
+      "role": "suivante",
+      "date": "2023-12-20",
+      "cloture": 1.65,
+      "volume": 313058,
+      "variation_pct": -19.5,
+      "volume_vs_moy20": 2.2
      }
     ]
    },
@@ -13696,6 +13755,16 @@
    "archive": "integral",
    "note": "Page du site de Portzamparc, lue par résumé le 04/12/2026 ; texte intégral non archivé. Source tierce (intermédiaire de l'opération).",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S318",
+   "date_source": "2023-12-19",
+   "type": "officiel",
+   "reference": "Rapport financier semestriel 2CRSi au 31 août 2023 (75 p.), déposé le 19/12/2023",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/EQS/8888/01/FCEQS005391_20231219.pdf",
+   "archive": "integral",
+   "note": "Dépôt DILA FCEQS005391. Texte : textes/S318.txt ; p. 39, 40 et 72 relues sur image (pistes/pieces/2026-12-05/). Pages des AG du 19/12/2024 (Internet Archive, captures des 14/12/2024 et 08/07/2025 de investors.2crsi.com/fr/assemblee-generale-2024/, 25 puis 27 documents) et du 18/12/2025 (site, 23 documents) relevées le 05/12/2026 : aucun compte consolidé de HAW.",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -18643,7 +18712,7 @@
    686249,
    480508,
    466955,
-   305593
+   306132
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
