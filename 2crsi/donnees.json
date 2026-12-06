@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-05",
- "mis_a_jour": "2026-12-05T07:47",
- "arrete_au": "2026-12-05",
+ "genere_le": "2026-12-06",
+ "mis_a_jour": "2026-12-06T06:22",
+ "arrete_au": "2026-12-06",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -915,14 +915,16 @@
    ],
    "statut": "doc",
    "titre": "Rapport semestriel au 31/08/2023 : fin de la consolidation IFRS, obligation de consolider attribuée à HAW, un seul commissaire aux comptes",
-   "texte": "Le rapport semestriel au 31/08/2023 (§ 2.3.4 « Évolution du reporting financier », p. 39-40) indique : « Le Groupe 2CRSi n'étant plus soumis à l'obligation de consolider depuis son passage sur Euronext Growth, 2CRSi abandonne la consolidation en IFRS. Eu égard à la réglementation française en vigueur, c'est la maison mère (HAW) qui a une obligation de consolidation. » Il ajoute : « 2CRSi veillera à mettre à disposition des actionnaires, au plus tard au moment de l'AG, les comptes consolidés du groupe HAW et à apporter des informations appropriées sur les différentes entités du groupe 2CRSi. » Et : « Toujours en conséquence de ce choix, 2CRSi n'aura plus besoin d'avoir 2 commissaires aux comptes (CAC). Le mandat de EY étant arrivé à son terme, SFR reste l'unique CAC de 2CRSi. Au niveau de HAW, EY et SFR continuent d'être les commissaires aux comptes. » La note sur les honoraires (p. 72) précise que les coûts d'audit liés à la consolidation « seront dorénavant portés par HAW ». Le communiqué du même jour ne reprend pas ces points. Les rapports annuels 2023-24 et 2024-25 présentent ensuite des comptes consolidés établis « de manière volontaire », sans mentionner HAW. Le projet de 8e résolution de l'AG du 17/12/2026 constate que les conditions de l'exemption d'établissement de comptes consolidés « ne sont pas réunies au titre des exercices clos le 30 juin 2024 et le 30 juin 2025 ».",
+   "texte": "Le rapport semestriel au 31/08/2023 (§ 2.3.4 « Évolution du reporting financier », p. 39-40) indique : « Le Groupe 2CRSi n'étant plus soumis à l'obligation de consolider depuis son passage sur Euronext Growth, 2CRSi abandonne la consolidation en IFRS. Eu égard à la réglementation française en vigueur, c'est la maison mère (HAW) qui a une obligation de consolidation. » Il ajoute : « 2CRSi veillera à mettre à disposition des actionnaires, au plus tard au moment de l'AG, les comptes consolidés du groupe HAW et à apporter des informations appropriées sur les différentes entités du groupe 2CRSi. » Et : « Toujours en conséquence de ce choix, 2CRSi n'aura plus besoin d'avoir 2 commissaires aux comptes (CAC). Le mandat de EY étant arrivé à son terme, SFR reste l'unique CAC de 2CRSi. Au niveau de HAW, EY et SFR continuent d'être les commissaires aux comptes. » La note sur les honoraires (p. 72) précise que les coûts d'audit liés à la consolidation « seront dorénavant portés par HAW ». Le communiqué du même jour ne reprend pas ces points. Le rapport annuel 2023-24 (p. 49) écrit que, « dans la mesure où la Société est contrôlée par la société HAW, elle n'est plus tenue d'établir des comptes consolidés en IFRS comme elle le faisait par le passé », et présente des comptes consolidés établis volontairement ; aucun des rapports suivants ne parle de comptes consolidés de HAW. Le projet de 8e résolution de l'AG du 17/12/2026 constate que les conditions de l'exemption d'établissement de comptes consolidés « ne sont pas réunies au titre des exercices clos le 30 juin 2024 et le 30 juin 2025 ».",
    "sources": [
     "S318",
-    "S308"
+    "S308",
+    "S203"
    ],
    "sources_libelle": [
     "Rapport semestriel au 31/08/2023, p. 39-40 et 72",
-    "Projets de résolutions de l'AG du 17/12/2026 (8e résolution)"
+    "Projets de résolutions de l'AG du 17/12/2026 (8e résolution)",
+    "Rapport annuel 2023-24, p. 49"
    ],
    "engagements": [
     {
