@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-06",
- "mis_a_jour": "2026-12-06T06:22",
- "arrete_au": "2026-12-06",
+ "genere_le": "2026-12-15",
+ "mis_a_jour": "2026-12-15T08:12",
+ "arrete_au": "2026-12-15",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 219,
-  "sources": 307
+  "evenements": 221,
+  "sources": 308
  },
  "evenements": [
   {
@@ -9973,6 +9973,31 @@
    "majeur": false
   },
   {
+   "id": "2026-12-01_aether-haffner",
+   "date": "2026-12-01",
+   "date_affichee": "1er déc. 2026 (date estimée)",
+   "sujets": [
+    "aether"
+   ],
+   "statut": "doc",
+   "titre": "Æther Infrastructures présente Haffner Energy comme partenaire : biomasse, froid et biochar « à l'étude »",
+   "texte": "Troisième post de la série hebdomadaire « Une semaine, un partenaire » de la page LinkedIn d'Æther Infrastructures. Il présente Haffner Energy, qui « valorise la biomasse résiduelle » : « À l'étude : production d'électricité renouvelable sur site, cogénération de froid pour les data centers et production de biochar, pour viser un bilan carbone net négatif. » Le post cite Philippe Haffner, PDG d'Haffner Energy, et annonce : « Rendez-vous la semaine prochaine pour découvrir un nouveau partenaire d'ÆTHER. » Il ne mentionne ni contrat, ni montant, ni calendrier. Date estimée : post affiché « 1 sem » le 14/12/2026.",
+   "sources": [
+    "S319"
+   ],
+   "sources_libelle": [
+    "Post LinkedIn d'Æther Infrastructures, n° 3 (Haffner Energy), début décembre 2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-07-08_aether-12-membres"
+    }
+   ],
+   "majeur": false
+  },
+  {
    "id": "2026-12-03_cgt-dumarey-cse",
    "date": "2026-12-03",
    "date_affichee": "3 déc. 2026 (CSE de novembre)",
@@ -10107,6 +10132,31 @@
    ],
    "engagements": [],
    "liens": [],
+   "majeur": false
+  },
+  {
+   "id": "2027-01-07_oddo-previsions",
+   "date": "2027-01-07",
+   "date_affichee": "7 janv. 2027",
+   "sujets": [
+    "res"
+   ],
+   "statut": "echeance",
+   "titre": "Échéance : prévisions chiffrées et marge d'EBITDA pour le Forum ODDO BHF de Lyon",
+   "texte": "Selon le CP du 26/11/2026 : « Le Groupe devrait publier, pour l’ouverture du Forum ODDO BHF de Lyon, le 7 janvier 2027, des prévisions chiffrées et des indications de marge d’EBITDA. » Le même CP précise que l'ambition annoncée « n’intègre aucun chiffre d’affaires au titre du contrat-cadre de 610 MUSD ni, pour le moment, de la commande NYGC ». À vérifier ensuite : publication d'un communiqué au plus tard le 07/01/2027, présence de prévisions chiffrées (chiffre d'affaires) et d'une indication de marge d'EBITDA.",
+   "sources": [
+    "S297"
+   ],
+   "sources_libelle": [
+    "CP 2CRSi du 26/11/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-26_commandes-en-cours-460m"
+    }
+   ],
    "majeur": false
   },
   {
@@ -13767,6 +13817,16 @@
    "archive": "integral",
    "note": "Dépôt DILA FCEQS005391. Texte : textes/S318.txt ; p. 39, 40 et 72 relues sur image (pistes/pieces/2026-12-05/). Pages des AG du 19/12/2024 (Internet Archive, captures des 14/12/2024 et 08/07/2025 de investors.2crsi.com/fr/assemblee-generale-2024/, 25 puis 27 documents) et du 18/12/2025 (site, 23 documents) relevées le 05/12/2026 : aucun compte consolidé de HAW.",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S319",
+   "date_source": "2026-12-01",
+   "type": "linkedin",
+   "reference": "Post LinkedIn d'Æther Infrastructures, « Une semaine, un partenaire #3 » : Haffner Energy",
+   "url": "https://lnkd.in/p/eUDE5wsZ",
+   "archive": "integral",
+   "note": "Texte collé par l'utilisateur le 14/12/2026 (post affiché « 1 sem • Modifié » ; date estimée au mardi 01/12, jour habituel de la série). Les salariés remerciés dans le post ne sont pas repris (personnes privées). Aucun post n° 4 relevé la semaine du 08/12 malgré l'annonce « Rendez-vous la semaine prochaine ».",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -15674,7 +15734,13 @@
    "2026-11-30",
    "2026-12-01",
    "2026-12-02",
-   "2026-12-03"
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11"
   ],
   "cloture": [
    5.37,
@@ -17194,7 +17260,13 @@
    19.52,
    21.04,
    19.86,
-   20.14
+   20.14,
+   19.16,
+   19.46,
+   19.54,
+   19.37,
+   19.12,
+   19.39
   ],
   "volume": [
    217653,
@@ -18714,7 +18786,13 @@
    686249,
    480508,
    466955,
-   306132
+   306132,
+   217901,
+   151513,
+   132896,
+   138589,
+   94019,
+   137165
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
