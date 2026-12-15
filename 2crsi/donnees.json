@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-15",
- "mis_a_jour": "2026-12-15T08:12",
+ "mis_a_jour": "2026-12-15T20:14",
  "arrete_au": "2026-12-15",
  "version_provisoire": false,
  "config": {
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 221,
-  "sources": 308
+  "evenements": 223,
+  "sources": 309
  },
  "evenements": [
   {
@@ -10027,6 +10027,64 @@
    "majeur": false
   },
   {
+   "id": "2026-12-15_cp-webinaire-6-janvier",
+   "date": "2026-12-15",
+   "date_affichee": "15 déc. 2026",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Webinaire pour les actionnaires individuels annoncé pour le 6 janvier 2027 ; réponses aux questions écrites de l'AG mises en ligne le 16/12 « après la clôture des marchés »",
+   "texte": "Selon le CP du 15/12/2026, 2CRSi « convie les actionnaires individuels à un webinaire d'information et d'échanges qui se tiendra le mercredi 6 janvier 2027 », avec Alain Wilmouth, Président-Directeur Général, « afin de présenter les perspectives du Groupe, d'apporter des éclairages sur ses objectifs et de répondre à leurs questions ». Le même CP indique : « 2CRSi mettra à disposition les réponses aux questions écrites reçues dans le cadre de l'Assemblée Générale Mixte du 17 décembre 2026, dès mercredi 16 décembre 2026 après la clôture des marchés. Ces éléments seront accessibles sur le site internet de la Société. » Selon l'avis de réunion, le vote en ligne (VOTACCESS) se clôt le 16/12/2026 à 15 h. Le CP ne mentionne pas le rapport de l'expert sur le contrat d'études conclu avec la holding.",
+   "sources": [
+    "S320",
+    "S213"
+   ],
+   "sources_libelle": [
+    "CP 2CRSi du 15/12/2026",
+    "BALO n° 135 du 11/11/2026, avis de réunion (clôture du vote en ligne)"
+   ],
+   "engagements": [
+    {
+     "id": "2026-12-15_cp-webinaire-6-janvier#e1",
+     "texte": "Mise en ligne, sur le site de la Société, des réponses aux questions écrites reçues pour l'AG du 17/12/2026, « dès mercredi 16 décembre 2026 après la clôture des marchés »",
+     "echeance": "2026-12-16",
+     "statut": "todo",
+     "statue_par": null,
+     "note": ""
+    },
+    {
+     "id": "2026-12-15_cp-webinaire-6-janvier#e2",
+     "texte": "Webinaire d'information et d'échanges pour les actionnaires individuels, avec le PDG, « le mercredi 6 janvier 2027 »",
+     "echeance": "2027-01-06",
+     "statut": "todo",
+     "statue_par": null,
+     "note": ""
+    }
+   ],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-17_ag-2026"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-15",
+      "cloture": 19.18,
+      "volume": 50931,
+      "variation_pct": 0.4,
+      "volume_vs_moy20": 0.1
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
    "id": "2026-12-17_ag-2026",
    "date": "2026-12-17",
    "date_affichee": "17 déc. 2026",
@@ -10132,6 +10190,32 @@
    ],
    "engagements": [],
    "liens": [],
+   "majeur": false
+  },
+  {
+   "id": "2027-01-06_webinaire-actionnaires",
+   "date": "2027-01-06",
+   "date_affichee": "6 janv. 2027",
+   "sujets": [
+    "gouv",
+    "res"
+   ],
+   "statut": "echeance",
+   "titre": "Échéance : webinaire pour les actionnaires individuels",
+   "texte": "Selon le CP du 15/12/2026, webinaire « d'information et d'échanges » avec Alain Wilmouth, Président-Directeur Général, le mercredi 6 janvier 2027, « afin de présenter les perspectives du Groupe, d'apporter des éclairages sur ses objectifs et de répondre à leurs questions » ; questions à adresser à investors@2crsi.com. Il précède d'un jour le Forum ODDO BHF de Lyon (07/01/2027), pour lequel le CP du 26/11/2026 annonce des prévisions chiffrées. À vérifier ensuite : tenue du webinaire, publication d'un enregistrement.",
+   "sources": [
+    "S320"
+   ],
+   "sources_libelle": [
+    "CP 2CRSi du 15/12/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-15_cp-webinaire-6-janvier"
+    }
+   ],
    "majeur": false
   },
   {
@@ -13827,6 +13911,16 @@
    "archive": "integral",
    "note": "Texte collé par l'utilisateur le 14/12/2026 (post affiché « 1 sem • Modifié » ; date estimée au mardi 01/12, jour habituel de la série). Les salariés remerciés dans le post ne sont pas repris (personnes privées). Aucun post n° 4 relevé la semaine du 08/12 malgré l'annonce « Rendez-vous la semaine prochaine ».",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S320",
+   "date_source": "2026-12-15",
+   "type": "CP",
+   "reference": "CP 2CRSi du 15/12/2026 : « 2CRSi organise un webinaire dédié aux actionnaires individuels le 6 janvier 2027 » (2 pages)",
+   "url": "https://investors.2crsi.com/fr/",
+   "archive": "integral",
+   "note": "PDF transmis par l'utilisateur le 15/12/2026 (textes/pdf/S320.pdf, texte : textes/S320.txt). Adresse exacte du communiqué à compléter (lien générique vers le site investisseurs en attendant le dépôt DILA relevé par la veille AMF). Lien d'inscription au webinaire : https://2crsi.engagestream.euronext.com/webinaire-dinformation-et-dechanges-dedie-aux-actionnaires-individuels",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -15740,7 +15834,9 @@
    "2026-12-08",
    "2026-12-09",
    "2026-12-10",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-14",
+   "2026-12-15"
   ],
   "cloture": [
    5.37,
@@ -17266,7 +17362,9 @@
    19.54,
    19.37,
    19.12,
-   19.39
+   19.39,
+   19.1,
+   19.18
   ],
   "volume": [
    217653,
@@ -18792,7 +18890,9 @@
    132896,
    138589,
    94019,
-   137165
+   137165,
+   122305,
+   50931
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
