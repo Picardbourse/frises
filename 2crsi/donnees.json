@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-15",
- "mis_a_jour": "2026-12-15T20:14",
- "arrete_au": "2026-12-15",
+ "genere_le": "2026-12-17",
+ "mis_a_jour": "2026-12-17T09:45",
+ "arrete_au": "2026-12-17",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 223,
-  "sources": 309
+  "evenements": 226,
+  "sources": 311
  },
  "evenements": [
   {
@@ -831,6 +831,54 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2023-10-16_cac-unique-decision",
+   "date": "2023-10-16",
+   "date_affichee": "16 oct. 2023",
+   "revele_le": "2026-12-17",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le conseil décide de ne pas remplacer EY, co-commissaire aux comptes : 2CRSi n'aura qu'un commissaire sur deux exercices",
+   "texte": "Selon la page des réponses aux actionnaires (version du 17/12/2026), « Le 16 octobre 2023, le conseil d'administration décide de ne pas remplacer EY, co-commissaire aux comptes dont le mandat arrive à échéance, en lien avec l'arrêt de la consolidation au niveau de 2CRSi » ; le mandat prend fin à l'issue de l'assemblée du 30/11/2023. Le rapport semestriel publié le 19/12/2023 indiquait que 2CRSi « n'aura plus besoin d'avoir 2 commissaires aux comptes ». La page ajoute que les comptes rendus du comité d'audit « ne montrent pas qu'il l'ait remise en cause, ni qu'il ait vérifié que les conditions de l'exemption étaient réunies », et que le conseil a constaté en novembre 2026, après l'avis écrit de deux cabinets d'avocats, « que ces conditions n'étaient pas réunies pour les exercices clos en 2024 et 2025 ». Il propose à l'assemblée du 17/12/2026 de nommer un second commissaire aux comptes, « avec une mission de régularisation » (8e résolution). Sur le tableau Middlenext, la page écrit que, pour la recommandation R6, « la mention « appliquée » était incomplète ».",
+   "sources": [
+    "S322"
+   ],
+   "sources_libelle": [
+    "Page « AG 2026 - Questions & réponses des actionnaires », version complétée, PDF du 17/12/2026 à 9 h 38 (réponse D11)"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-16_reponses-questions-ecrites"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2023-10-16",
+      "cloture": 1.035,
+      "volume": 38704,
+      "variation_pct": -7.6,
+      "volume_vs_moy20": 1.7
+     },
+     {
+      "role": "suivante",
+      "date": "2023-10-17",
+      "cloture": 0.98,
+      "volume": 21001,
+      "variation_pct": -5.3,
+      "volume_vs_moy20": 0.9
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2023-11-15_haw-achat-2023",
@@ -3002,10 +3050,12 @@
    "titre": "Valeo et 2CRSi présentent un data center edge à immersion pour l'Inde",
    "texte": "Communiqué commun publié à l'AI Impact Summit de New Delhi. Valeo et 2CRSi y présentent une unité de centre de données de périphérie refroidie par immersion, autonome, sans eau ni refroidisseur, destinée aux sites proches des antennes relais ; le texte la dit « totalement fonctionnelle » et parle d'une « alliance stratégique ». 2CRSi apporte son expertise « en architecture et fabrication de serveurs », Valeo la gestion thermique et l'intégration système. Pour commercialiser la technologie, les partenaires suivront en 2026 « une feuille de route d'industrialisation rigoureuse », « incluant des séries pilotes, des validations terrain approfondies et des processus de certification ». La conception pour l'industrialisation et la production « seront réalisées en Inde, en s'appuyant sur l'empreinte industrielle de Valeo à Pune et Chennai ». Seule donnée de puissance : l'exemple d'« une charge IT de 1,5 kW ». Le communiqué ne donne ni volume, ni montant, ni opérateur client, et ne précise ni la forme juridique de l'alliance ni qui vend le produit.",
    "sources": [
-    "S004"
+    "S004",
+    "S322"
    ],
    "sources_libelle": [
-    "CP du 16/02/2026 (AMF EQS FCEQS008030)"
+    "CP du 16/02/2026 (AMF EQS FCEQS008030)",
+    "Page « AG 2026 - Questions & réponses des actionnaires », version du 17/12/2026 (réponse F8-F10)"
    ],
    "engagements": [
     {
@@ -3014,7 +3064,7 @@
      "echeance": "2026-11-30",
      "statut": "todo",
      "statue_par": null,
-     "note": "Citation vérifiée sur le texte intégral du CP (S004). Au webinaire du 03/11/2026 (S186), le PDG indique que des problèmes techniques restent à régler « d'ici du mois de décembre » et que des clients « attendent un prototype pour le tester et le valider définitivement » ; statut à établir sur une source postérieure au 30/11/2026."
+     "note": "Citation vérifiée sur le texte intégral du CP (S004). Au webinaire du 03/11/2026 (S186), le PDG indique que des problèmes techniques restent à régler « d'ici du mois de décembre » et que des clients « attendent un prototype pour le tester et le valider définitivement » ; statut à établir sur une source postérieure au 30/11/2026. Page des réponses aux actionnaires du 17/12/2026 (S322) : « Le démarrage n'a pas eu lieu, le cycle de validation n'étant pas encore finalisé » ; « aucune nouvelle date de démarrage n'a été arrêtée »."
     }
    ],
    "liens": [
@@ -8407,7 +8457,7 @@
      "echeance": "2026-12-17",
      "statut": "todo",
      "statue_par": null,
-     "note": ""
+     "note": "la Société écrit le 16/12/2026 : « La Société n'a pas tenu cet engagement et le regrette » (S321) ; une visioconférence est annoncée pour le 06/01/2027"
     },
     {
      "id": "2026-11-01_lettre-actionnaires#e3",
@@ -8608,38 +8658,40 @@
     "S176",
     "S177",
     "S015",
-    "S186"
+    "S186",
+    "S322"
    ],
    "sources_libelle": [
     "CP 2CRSi du 03/11/2026",
     "Communiqué EDF / MARA / NJJ du 20/02/2026 (actionnariat d'Exaion)",
     "Webinaire du PDG du 19/06/2026 (grille de remises)",
-    "Webinaire investisseurs professionnels et analystes du 03/11/2026 (transcription automatique)"
+    "Webinaire investisseurs professionnels et analystes du 03/11/2026 (transcription automatique)",
+    "Page « AG 2026 - Questions & réponses des actionnaires », version du 17/12/2026 (réponse F11-F12)"
    ],
    "engagements": [
     {
      "id": "2026-11-03_commande-exaion#e1",
      "texte": "17 serveurs HGX B300 livrés à Exaion « dès cette semaine »",
      "echeance": "2026-11-08",
-     "statut": "nd",
-     "statue_par": null,
-     "note": "aucune pièce de 2CRSi trouvée au 25/11/2026 ; MARA (09/11/2026, S285 à S287) indique des B300 livrés de novembre à début décembre pour Exaion, sans nommer le fournisseur"
+     "statut": "ok",
+     "statue_par": "S322",
+     "note": "la page des réponses aux actionnaires (version du 17/12/2026) indique : « État des livraisons au 17 décembre : l'intégralité des serveurs ont été livrés et payés » ; elle ne date pas chaque lot"
     },
     {
      "id": "2026-11-03_commande-exaion#e2",
      "texte": "33 serveurs supplémentaires livrés « d'ici fin novembre »",
      "echeance": "2026-11-30",
-     "statut": "todo",
-     "statue_par": null,
-     "note": ""
+     "statut": "ok",
+     "statue_par": "S322",
+     "note": "la page des réponses aux actionnaires (version du 17/12/2026) indique : « État des livraisons au 17 décembre : l'intégralité des serveurs ont été livrés et payés » ; elle ne date pas chaque lot"
     },
     {
      "id": "2026-11-03_commande-exaion#e3",
      "texte": "Les 33 derniers serveurs livrés « avant la fin décembre » (83 au total d'ici fin 2026)",
      "echeance": "2026-12-31",
-     "statut": "todo",
-     "statue_par": null,
-     "note": ""
+     "statut": "ok",
+     "statue_par": "S322",
+     "note": "tenu en avance : « État des livraisons au 17 décembre : l'intégralité des serveurs ont été livrés et payés »"
     }
    ],
    "liens": [
@@ -8699,7 +8751,7 @@
      "echeance": "2026-12-17",
      "statut": "todo",
      "statue_par": null,
-     "note": ""
+     "note": "page des réponses aux actionnaires du 16/12/2026 (S321) : « Aucune entrée ni aucune sortie n'est intervenue depuis cette date. »"
     },
     {
      "id": "2026-11-03_webinaire-pros#e2",
@@ -8707,7 +8759,7 @@
      "echeance": "2026-11-30",
      "statut": "todo",
      "statue_par": null,
-     "note": "Webinaire du 03/11/2026, vers 30:41 (transcription automatique)."
+     "note": "Webinaire du 03/11/2026, vers 30:41 (transcription automatique). Page des réponses aux actionnaires du 16/12/2026 (S321) : M. Nicolas Bernardo est directeur administratif et financier du groupe « depuis le 28 septembre 2026 » ; le départ du directeur financier externe n'y est pas mentionné."
     }
    ],
    "liens": [
@@ -10049,9 +10101,9 @@
      "id": "2026-12-15_cp-webinaire-6-janvier#e1",
      "texte": "Mise en ligne, sur le site de la Société, des réponses aux questions écrites reçues pour l'AG du 17/12/2026, « dès mercredi 16 décembre 2026 après la clôture des marchés »",
      "echeance": "2026-12-16",
-     "statut": "todo",
-     "statue_par": null,
-     "note": ""
+     "statut": "ok",
+     "statue_par": "S321",
+     "note": "page relevée en ligne le 16/12/2026 à 18 h 43 (40 questions), complétée le 17/12 (65 questions)"
     },
     {
      "id": "2026-12-15_cp-webinaire-6-janvier#e2",
@@ -10075,13 +10127,73 @@
      {
       "role": "jour",
       "date": "2026-12-15",
-      "cloture": 19.18,
-      "volume": 50931,
-      "variation_pct": 0.4,
-      "volume_vs_moy20": 0.1
+      "cloture": 19.33,
+      "volume": 85413,
+      "variation_pct": 1.2,
+      "volume_vs_moy20": 0.2
      }
     ]
    },
+   "majeur": true
+  },
+  {
+   "id": "2026-12-16_reponses-questions-ecrites",
+   "date": "2026-12-16",
+   "date_affichee": "16 déc. 2026",
+   "sujets": [
+    "gouv",
+    "pl",
+    "res"
+   ],
+   "statut": "doc",
+   "titre": "Réponses aux questions écrites des actionnaires mises en ligne : 40 questions le 16/12 au soir, 65 le 17/12 au matin",
+   "texte": "La page « AG 2026 - Questions & réponses des actionnaires » est en ligne le 16/12/2026 au soir, après la clôture du vote par internet (16/12 à 15 h) : la version relevée à 18 h 43 compte 40 questions en sept sections (A à G). La version relevée le 17/12 à 9 h 38, avant l'assemblée de 11 h, en compte 65 ; les réponses renvoient par endroits à des questions numérotées 13, 67, 82 et 92. Réunion promise avant l'assemblée : « La Société n'a pas tenu cet engagement et le regrette. » Une visioconférence est annoncée « le mercredi 6 janvier à 18h » et un « compte rendu détaillé » de l'assemblée sera publié. Contrat d'études avec HAW, holding du Président-Directeur Général (14 042 478,50 € HT) : la cession est « exclusive, définitive et irrévocable » ; « Le contrat ne prévoit pas de licence de retour au profit de 2CRSi » ; le transfert des droits « est intervenu à la signature du contrat, indépendamment du paiement du prix ». Le contrat, daté du 29/06/2026, « n'a été présenté ni au comité ni au conseil avant sa conclusion » ; le conseil l'a autorisé le 30/10/2026 « sur demande du commissaire aux compte ». « La valeur du contrat d'études fait l'objet d'une expertise indépendante, et le prix sera ajusté » : la page ne donne aucune conclusion de l'expert. Vente de 118 serveurs à Alispalu (31/12/2024) : 32 800 € HT l'unité, puis un complément de 11 000 € par serveur facturé le 10/03/2026 ; le comité d'audit n'a été saisi ni de la vente ni du complément. Comptes : pour les opérations dont le commissaire aux comptes a jugé la documentation insuffisante, la Société « n'a pas trouvé le moyen » de réunir les éléments manquants et écrit : « Il ne paraît pas possible de documenter après coup ce qui n'a pas pu l'être au moment de l'audit. » Les insuffisances relevées ne sont limitées « ni à la filiale américaine ni à un seul client ». Le commissaire aux comptes « ne s'est pas prononcé sur les comptes de l'exercice 2026-2027 ». Gouvernance : six administrateurs dont deux indépendants après l'assemblée ; selon la page, la candidate dont la nomination a été retirée a écrit le 13/11/2026 vouloir « reporter d'une année son entrée au conseil » ; le conseil a l'intention de coopter un ou deux administrateurs indépendants « durant les prochaines semaines » ; « Aucune entrée ni aucune sortie n'est intervenue » depuis l'annonce du 03/11/2026. Sur l'indépendance de la présidente du comité d'audit et des risques, la réponse commence par « Mauvaise interprétation du lecteur » et renvoie au rapport financier annuel. La direction générale reste assurée par le Président-Directeur Général ; une évolution du contrat de travail de la directrice présentée le 03/11, « sans mandat social », est envisagée au 01/01/2027. Financement : la Société « publiera ses prévisions chiffrées pour 2026-2027 le 7 janvier 2027 ; elle y indiquera ses besoins de financement » ; « À ce jour, le conseil n'a décidé aucune utilisation des résolutions 13 à 16 » ; « La continuité d'exploitation de 2CRSi ne repose sur aucun nouvel apport de HAW » ; 2CRSi « n'a aucune garantie, caution ou sûreté au profit de HAW, d'Aether Infrastructures ou de leurs prêteurs ». Sur les ressources et les emprunts de HAW : « 2CRSi ne peut pas répondre à sa place ». Fournisseurs des cartes mères et des plateformes : « ces informations relèvent du secret des affaires ». Écarts avec les pièces antérieures : la page donne une variation du besoin en fonds de roulement de « - 22.1 M€ » dont « une hausse des dettes d'exploitation de 9,4 M€ », quand le tableau de flux du rapport financier annuel (3.1.4) indique -14 415 k€ et des dettes en baisse de 9 949 k€ ; elle dit la facturation de la convention de services « semestrielle », le rapport spécial du commissaire « sur base trimestrielle ».",
+   "sources": [
+    "S321",
+    "S322",
+    "S173"
+   ],
+   "sources_libelle": [
+    "Page « AG 2026 - Questions & réponses des actionnaires », site investisseurs de 2CRSi, version relevée le 16/12/2026 à 18 h 43",
+    "Même page, version complétée, PDF du 17/12/2026 à 9 h 38 (sections A à G)",
+    "Rapport financier annuel 2025-26 (tableau de flux, 3.1.4)"
+   ],
+   "engagements": [
+    {
+     "id": "2026-12-16_reponses-questions-ecrites#e1",
+     "texte": "Prévisions chiffrées pour 2026-2027 publiées le 7 janvier 2027 ; la Société « y indiquera ses besoins de financement »",
+     "echeance": "2027-01-07",
+     "statut": "todo",
+     "statue_par": null,
+     "note": "le CP du 26/11/2026 écrivait « devrait publier »"
+    },
+    {
+     "id": "2026-12-16_reponses-questions-ecrites#e2",
+     "texte": "« Compte rendu détaillé » de l'assemblée du 17/12/2026 publié sur le site internet de la Société",
+     "echeance": "2027-01-31",
+     "statut": "todo",
+     "statue_par": null,
+     "note": "aucune date annoncée ; échéance de suivi fixée par la frise"
+    },
+    {
+     "id": "2026-12-16_reponses-questions-ecrites#e3",
+     "texte": "Procédure de documentation de bout en bout : « la Société en rendra compte lors de la publication de ses résultats semestriels »",
+     "echeance": "2027-04-30",
+     "statut": "todo",
+     "statue_par": null,
+     "note": "aucune date annoncée ; échéance alignée sur celle du rapport semestriel"
+    }
+   ],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-15_cp-webinaire-6-janvier"
+    },
+    {
+     "type": "precise",
+     "cible": "2026-12-17_ag-2026"
+    }
+   ],
    "majeur": true
   },
   {
@@ -10105,6 +10217,38 @@
     {
      "type": "precise",
      "cible": "2026-11-11_balo-avis-ag"
+    }
+   ],
+   "majeur": false
+  },
+  {
+   "id": "2026-12-17_reponses-commerce-aether-nygc",
+   "date": "2026-12-17",
+   "date_affichee": "17 déc. 2026",
+   "sujets": [
+    "aether",
+    "nygc",
+    "valeo",
+    "mkt"
+   ],
+   "statut": "doc",
+   "titre": "Réponses aux actionnaires : aucune commande ferme d'Aether, commande NYGC non activée, production Valeo en Inde non démarrée, serveurs Exaion « livrés et payés »",
+   "texte": "Version de la page des réponses relevée le 17/12/2026 à 9 h 38. Æther : « À ce jour, Aether Infrastructures n'a passé aucune commande ferme de serveurs à 2CRSi » ; l'ambition d'un milliard d'euros « ne dépend pas de l'attribution du lot 1 » ; la Société « n'a publié ni cette part, ni le chiffre d'affaires qu'elle attend d'Aether Infrastructures ». HAW est « provisoirement » l'actionnaire unique d'Aether Infrastructures. FR-SXB2 : promesse signée le 09/10/2026, site pris à bail depuis le 15/10/2026. FR-SXB1 : « Négociations toujours en cours, si accord, la vente devrait être effective en 2027. » Toute commande d'Aether « sera soumise à l'autorisation préalable du conseil d'administration ». NYGC : la commande de 290 M USD, « en prix catalogue », signée le 27/09/2025 entre 2CRSi Corporation et NYGC, est subordonnée à une activation qui « n'est pas intervenue » ; « aucun chiffre d'affaires n'a été comptabilisé ». Depuis le 30/09/2026, chaque partie peut la résilier ; « Aucun avenant prolongeant la période n'a été signé pour le moment. » 2CRSi Corporation loue le site de Rouses Point depuis mars 2020 ; « elle ne l'a pas acquis ». Valeo, Inde : « Le démarrage n'a pas eu lieu, le cycle de validation n'étant pas encore finalisé » ; « aucune nouvelle date de démarrage n'a été arrêtée ». Exaion (commande annoncée le 03/11/2026) : « État des livraisons au 17 décembre : l'intégralité des serveurs ont été livrés et payés. » Edge : les contacts du salon SC26 « n'ont donné lieu qu'à une seule commande : un pilote (POC) de 15 k$ ». Carnet : « La Société n'a publié aucune mise à jour depuis son communiqué du 26 novembre 2026 » ; les acomptes sont « déjà reçus pour certaines » commandes, « ou à recevoir dès la validation de conformité ». Annonces de NVIDIA du 10/12/2026 : la Société « n'est donc pas en mesure d'en chiffrer l'effet sur son activité » et rappelle que les produits intégrant des composants NVIDIA « représentent plus de 90 % du chiffre d'affaires ».",
+   "sources": [
+    "S322"
+   ],
+   "sources_libelle": [
+    "Page « AG 2026 - Questions & réponses des actionnaires », version complétée, PDF du 17/12/2026 à 9 h 38 (sections A, E, F, G)"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-16_reponses-questions-ecrites"
+    },
+    {
+     "type": "precise",
+     "cible": "2026-11-26_commandes-en-cours-460m"
     }
    ],
    "majeur": false
@@ -10202,12 +10346,14 @@
    ],
    "statut": "echeance",
    "titre": "Échéance : webinaire pour les actionnaires individuels",
-   "texte": "Selon le CP du 15/12/2026, webinaire « d'information et d'échanges » avec Alain Wilmouth, Président-Directeur Général, le mercredi 6 janvier 2027, « afin de présenter les perspectives du Groupe, d'apporter des éclairages sur ses objectifs et de répondre à leurs questions » ; questions à adresser à investors@2crsi.com. Il précède d'un jour le Forum ODDO BHF de Lyon (07/01/2027), pour lequel le CP du 26/11/2026 annonce des prévisions chiffrées. À vérifier ensuite : tenue du webinaire, publication d'un enregistrement.",
+   "texte": "Selon le CP du 15/12/2026, webinaire « d'information et d'échanges » avec Alain Wilmouth, Président-Directeur Général, le mercredi 6 janvier 2027, « afin de présenter les perspectives du Groupe, d'apporter des éclairages sur ses objectifs et de répondre à leurs questions » ; questions à adresser à investors@2crsi.com. Il précède d'un jour le Forum ODDO BHF de Lyon (07/01/2027), pour lequel le CP du 26/11/2026 annonce des prévisions chiffrées. À vérifier ensuite : tenue du webinaire, publication d'un enregistrement. La page des réponses aux actionnaires du 16/12/2026 fixe l'heure : « le mercredi 6 janvier à 18h ».",
    "sources": [
-    "S320"
+    "S320",
+    "S321"
    ],
    "sources_libelle": [
-    "CP 2CRSi du 15/12/2026"
+    "CP 2CRSi du 15/12/2026",
+    "Page « AG 2026 - Questions & réponses des actionnaires », site investisseurs de 2CRSi, version relevée le 16/12/2026 à 18 h 43"
    ],
    "engagements": [],
    "liens": [
@@ -13921,6 +14067,26 @@
    "archive": "integral",
    "note": "PDF transmis par l'utilisateur le 15/12/2026 (textes/pdf/S320.pdf, texte : textes/S320.txt). Adresse exacte du communiqué à compléter (lien générique vers le site investisseurs en attendant le dépôt DILA relevé par la veille AMF). Lien d'inscription au webinaire : https://2crsi.engagestream.euronext.com/webinaire-dinformation-et-dechanges-dedie-aux-actionnaires-individuels",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S321",
+   "date_source": "2026-12-16",
+   "type": "CP newsroom",
+   "reference": "Page « AG 2026 - Questions & réponses des actionnaires » du site investisseurs de 2CRSi (40 questions, 27 réponses, sections A à G)",
+   "url": "https://investors.2crsi.com/ag-2026-questions-reponses-des-actionnaires",
+   "archive": "integral",
+   "note": "Relevée le 16/12/2026 à 18 h 43 par l'action « récupérer pièces » ; texte intégral dans textes/S321.txt. La page renvoie à des questions numérotées 67, 82 et 92. Pas encore utilisée dans la frise.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S322",
+   "date_source": "2026-12-17",
+   "type": "CP newsroom",
+   "reference": "Page « AG 2026 - Questions & réponses des actionnaires » du site investisseurs de 2CRSi, version complétée (65 questions, sections A à G), sept PDF",
+   "url": "https://investors.2crsi.com/ag-2026-questions-reponses-des-actionnaires",
+   "archive": "integral",
+   "note": "Sept PDF imprimés depuis la page par l'utilisateur le 17/12/2026 à 9 h 38 (textes/pdf/S322_A.pdf à S322_G.pdf), texte dans textes/S322.txt. Complète S321 (version du 16/12 à 18 h 43, 40 questions) : ajouts A9, A10, B2, D9 à D14, F7 à F23. La question F17 est annoncée dans un titre mais son texte n'apparaît pas.",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -17364,7 +17530,7 @@
    19.12,
    19.39,
    19.1,
-   19.18
+   19.33
   ],
   "volume": [
    217653,
@@ -18892,7 +19058,7 @@
    94019,
    137165,
    122305,
-   50931
+   85413
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
