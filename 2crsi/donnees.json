@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-17",
- "mis_a_jour": "2026-12-17T09:45",
- "arrete_au": "2026-12-17",
+ "genere_le": "2026-12-18",
+ "mis_a_jour": "2026-12-18T17:26",
+ "arrete_au": "2026-12-18",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 226,
-  "sources": 311
+  "evenements": 227,
+  "sources": 316
  },
  "evenements": [
   {
@@ -10131,6 +10131,14 @@
       "volume": 85413,
       "variation_pct": 1.2,
       "volume_vs_moy20": 0.2
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-16",
+      "cloture": 18.81,
+      "volume": 150816,
+      "variation_pct": -2.7,
+      "volume_vs_moy20": 0.4
      }
     ]
    },
@@ -10194,6 +10202,28 @@
      "cible": "2026-12-17_ag-2026"
     }
    ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-16",
+      "cloture": 18.81,
+      "volume": 150816,
+      "variation_pct": -2.7,
+      "volume_vs_moy20": 0.4
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-17",
+      "cloture": 19.6,
+      "volume": 208048,
+      "variation_pct": 4.2,
+      "volume_vs_moy20": 0.6
+     }
+    ]
+   },
    "majeur": true
   },
   {
@@ -10251,6 +10281,61 @@
      "cible": "2026-11-26_commandes-en-cours-460m"
     }
    ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-17",
+      "cloture": 19.6,
+      "volume": 208048,
+      "variation_pct": 4.2,
+      "volume_vs_moy20": 0.6
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-12-17_amador-tac-incomplet",
+   "date": "2026-12-17",
+   "date_affichee": "17 déc. 2026",
+   "sujets": [
+    "nygc"
+   ],
+   "statut": "doc",
+   "titre": "Comté d'Amador : le comité technique juge incomplète la demande de permis du data center de Buena Vista",
+   "texte": "Le 17/12/2026, le comité technique (Technical Advisory Committee) du comté d'Amador examine la demande de permis d'usage UP-26;11-2 de NewYork GreenCloud, LLC (point 2 de l'ordre du jour). Selon l'ordre du jour, le comité vérifie seulement que le dossier est complet ; « TAC does not have authority to approve or deny a discretionary project ». Un dossier complet est la première étape avant que le comté demande les études environnementales (CEQA). Après la présentation du demandeur et les interventions du public, les services du comté demandent notamment des éléments sur les terrassements et le drainage, les eaux du circuit de refroidissement, le trafic routier du projet et de la centrale, des plans et élévations lisibles, les fiches techniques des batteries, la durée maximale de fonctionnement des turbines à gaz de secours, l'intégration au dossier de la centrale biomasse et des activités citées dans la lettre du demandeur (biochar, séquestration du carbone), ainsi qu'une étude des ressources culturelles couvrant tout le site, centrale comprise [1:49:42-1:56:15]. Le responsable du district de la qualité de l'air indique n'avoir reçu aucune spécification des turbines [1:47:15]. Le comité adopte une motion déclarant la demande incomplète [1:56:29-1:57:00] ; selon son président, le personnel dispose de 30 jours pour adresser au demandeur la liste des pièces manquantes, et l'examen reprend après leur dépôt. Ces éléments proviennent de l'enregistrement publié par le comté (transcription automatique, une erreur est possible) ; ce comité ne publie pas de compte rendu écrit.",
+   "sources": [
+    "S329",
+    "S330"
+   ],
+   "sources_libelle": [
+    "Enregistrement de la séance du comité technique du comté d'Amador, 17/12/2026 (transcription automatique)",
+    "Ordre du jour du comité technique du 17/12/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-18_nygc-demande-permis"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-17",
+      "cloture": 19.6,
+      "volume": 208048,
+      "variation_pct": 4.2,
+      "volume_vs_moy20": 0.6
+     }
+    ]
+   },
    "majeur": false
   },
   {
@@ -14087,6 +14172,56 @@
    "archive": "integral",
    "note": "Sept PDF imprimés depuis la page par l'utilisateur le 17/12/2026 à 9 h 38 (textes/pdf/S322_A.pdf à S322_G.pdf), texte dans textes/S322.txt. Complète S321 (version du 16/12 à 18 h 43, 40 questions) : ajouts A9, A10, B2, D9 à D14, F7 à F23. La question F17 est annoncée dans un titre mais son texte n'apparaît pas.",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S323",
+   "date_source": "2026-12-17",
+   "type": "CP newsroom",
+   "reference": "Page « AG 2026 - Questions & réponses des actionnaires » du site investisseurs de 2CRSi, troisième état (76 questions, sections A à H)",
+   "url": "https://investors.2crsi.com/ag-2026-questions-reponses-des-actionnaires",
+   "archive": "integral",
+   "note": "Relevée le 17/12/2026 vers 10 h 32 par l'action « récupérer pièces » ; texte dans textes/S323.txt. Ajouts depuis S322 (9 h 38) : F24 à F30, G6, G7, nouvelle section H (H1, H2). Le texte relevé s'arrête au milieu de la réponse H1-H2 : fin à relire. Pas encore utilisée dans la frise.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S324",
+   "date_source": "2026-12-17",
+   "type": "CP newsroom",
+   "reference": "Page « AG 2026 - Questions & réponses des actionnaires » du site investisseurs de 2CRSi, quatrième état (76 questions, sections A à H)",
+   "url": "https://investors.2crsi.com/ag-2026-questions-reponses-des-actionnaires",
+   "archive": "integral",
+   "note": "Relevée le 17/12/2026 vers 10 h 52 par l'action « récupérer pièces » ; texte dans textes/S324.txt. Seul changement depuis S323 (10 h 32) : cette phrase ajoutée à la réponse G6 (contrat malaisien). La réponse H1-H2 se termine au même endroit dans les deux relevés. Pas encore utilisée dans la frise.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S325",
+   "date_source": "2026-12-17",
+   "type": "CP newsroom",
+   "reference": "Page « AG 2026 - Questions & réponses des actionnaires » du site investisseurs de 2CRSi, cinquième état (77 questions, sections A à H)",
+   "url": "https://investors.2crsi.com/ag-2026-questions-reponses-des-actionnaires",
+   "archive": "integral",
+   "note": "Relevée le 17/12/2026 vers 11 h 13, pendant l'assemblée, par l'action « récupérer pièces » ; texte dans textes/S325.txt. Seul ajout depuis S324 (10 h 52) : la question C7 (factures à établir, saisie conservatoire, loyers). La réponse ne mentionne ni l'ordonnance de référé du 28/05/2026 (S267) ni le jugement du 10/06/2026 (S266). Pas encore utilisée dans la frise.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S329",
+   "date_source": "2026-12-17",
+   "type": "transcription",
+   "reference": "Comté d'Amador, enregistrement audio de la séance du comité technique (Technical Advisory Committee) du 17/12/2026 (1 h 58 min 52 s) : transcription automatique",
+   "url": "https://www.amadorcounty.gov/home/showpublisheddocument/59526/639331215557360123",
+   "archive": "integral",
+   "note": "Extraits du point 2 dans textes/S329.txt : transcription automatique (Whisper) du 18/12/2026, une erreur est possible ; motion réécoutée avec un second modèle. Fichier audio de 21 398 364 octets, SHA-256 db910d56b59d585019be902a50882ecfcf099352eb3e77c103a96480f7406b0e. Ce comité ne publie pas de compte rendu écrit. Les noms des personnes privées intervenues en séance ne sont pas reproduits.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S330",
+   "date_source": "2026-12-11",
+   "type": "officiel",
+   "reference": "Comté d'Amador, comité technique (Technical Advisory Committee) : ordre du jour de la séance du 17/12/2026 (« TAC.12.17.26.AGENDA », 2 pages)",
+   "url": "https://www.amadorcounty.gov/home/showpublisheddocument/59456/639325138668470000",
+   "archive": "integral",
+   "note": "Extrait (point 2) dans textes/S330.txt ; document en ligne au plus tard le 11/12/2026.",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -16002,7 +16137,9 @@
    "2026-12-10",
    "2026-12-11",
    "2026-12-14",
-   "2026-12-15"
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17"
   ],
   "cloture": [
    5.37,
@@ -17530,7 +17667,9 @@
    19.12,
    19.39,
    19.1,
-   19.33
+   19.33,
+   18.81,
+   19.6
   ],
   "volume": [
    217653,
@@ -19058,7 +19197,9 @@
    94019,
    137165,
    122305,
-   85413
+   85413,
+   150816,
+   208048
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
