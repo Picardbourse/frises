@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-11-25",
- "mis_a_jour": "2026-11-25T16:15",
- "arrete_au": "2026-11-25",
+ "genere_le": "2026-12-22",
+ "mis_a_jour": "2026-12-22T16:41",
+ "arrete_au": "2026-12-22",
  "version_provisoire": false,
  "config": {
   "code": "theranexus",
@@ -73,8 +73,8 @@
   "lectures": []
  },
  "nb": {
-  "evenements": 180,
-  "sources": 207
+  "evenements": 182,
+  "sources": 210
  },
  "evenements": [
   {
@@ -7630,8 +7630,8 @@
     "gouv"
    ],
    "statut": "doc",
-   "titre": "DEU 2025 : capitaux propres de 3 985 k€ fin 2025 ; résultat d'exploitation de -2 049 k€, contre -4 049 k€ dans le CP",
-   "texte": "Le DEU indique un résultat d'exploitation de -2 048 724 € et un résultat net de -3 001 558 €, identique à celui du CP ; l'écart de 2 000 k€ sur le résultat d'exploitation est à vérifier dans les comptes [non vérifié]. Le paiement Exeltis de 2 M€ figure en produits constatés d'avance. Clauses : Exeltis peut résilier sans enregistrement dans un marché européen dans les 2 ans suivant le dépôt ; Biocodex prévoit 12 M€ plus 2 M€ de financement initial du besoin en fonds de roulement de Batten-1, résiliation possible avec préavis de 6 mois sauf pendant l'essai. 12 salariés ; CAC Ernst & Young et Autres (Franck Sebag) ; continuité assurée pour plus de 12 mois ; dilution potentielle de 904 000 actions (5,9 %).",
+   "titre": "DEU 2025 : capitaux propres de 1 985 k€ fin 2025 et résultat d'exploitation de -4 049 k€ au bilan ; 3 985 k€ et -2 049 k€ dans les facteurs de risque",
+   "texte": "Les tableaux financiers du DEU (section 7.2) donnent un résultat d'exploitation de -4 048 724 €, un résultat net de -3 001 558 € et des capitaux propres de 1 985 493 €, comme le CP du 28/04/2026. La section des facteurs de risque (3.3.1) écrit des pertes opérationnelles de -2 048 724 € et des capitaux propres de 3 985 493 €. L'écart est de 2 000 000 € dans les deux cas ; le paiement Exeltis de 2 M€ figure au bilan en produits constatés d'avance. Clauses : Exeltis peut résilier sans enregistrement dans un marché européen dans les 2 ans suivant le dépôt ; Biocodex prévoit 12 M€ plus 2 M€ de financement initial du besoin en fonds de roulement de Batten-1, résiliation possible avec préavis de 6 mois sauf pendant l'essai. 12 salariés ; CAC Ernst & Young et Autres (Franck Sebag) ; continuité assurée pour plus de 12 mois ; dilution potentielle de 904 000 actions (5,9 %).",
    "sources": [
     "S157"
    ],
@@ -8381,6 +8381,101 @@
    "majeur": false
   },
   {
+   "id": "2026-12-15_debut-essai-pays-bas-ctis",
+   "date": "2026-12-15",
+   "date_affichee": "15 déc. 2026",
+   "sujets": [
+    "batten",
+    "regl"
+   ],
+   "statut": "doc",
+   "titre": "Registre européen : début de l'essai Batten-1-02 notifié aux Pays-Bas au 15 décembre 2026",
+   "texte": "La fiche 2023-510533-29-00 du registre européen des essais cliniques (CTIS), publiée le 16/12/2026 et relevée le 22/12/2026, porte pour les Pays-Bas (centre d'Utrecht) une notification de début d'essai (« START_OF_TRIAL ») datée du 15/12/2026 ; les cinq autres pays n'ont aucune notification. Le règlement (UE) n° 536/2014 définit le début d'un essai comme le premier acte de recrutement d'un participant potentiel, sauf définition différente dans le protocole (article 2), et prévoit une notification distincte pour la première visite du premier participant (article 36) ; la fiche n'en porte pas à cette date. Une modification non substantielle a été déposée et autorisée le 04/12/2026. Au registre américain, la fiche NCT07882290 est toujours « Not yet recruiting », sans mise à jour depuis celle publiée le 20/10/2026. Aucun communiqué de la société sur un premier patient au 22/12/2026.",
+   "sources": [
+    "S209",
+    "S210",
+    "S172"
+   ],
+   "sources_libelle": [
+    "Registre européen CTIS, fiche 2023-510533-29-00 (publiée le 16/12/2026)",
+    "Règlement (UE) n° 536/2014, articles 2 et 36",
+    "Registre ClinicalTrials.gov, fiche NCT07882290 (relevée le 22/12/2026)"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-11-19_autorisations-ue-batten-1-02"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-15",
+      "cloture": 2.99,
+      "volume": 23931,
+      "variation_pct": 0.7,
+      "volume_vs_moy20": 0.6
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-16",
+      "cloture": 2.975,
+      "volume": 18215,
+      "variation_pct": -0.5,
+      "volume_vs_moy20": 0.5
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-12-17_clear-syn-fondation-michael-j-fox",
+   "date": "2026-12-17",
+   "date_affichee": "17 déc. 2026",
+   "sujets": [
+    "autre",
+    "fin"
+   ],
+   "statut": "doc",
+   "titre": "Soutien de la Fondation Michael J. Fox au projet CLEAR-SYN (THN-ASO1, maladie de Parkinson) : budget de 1,8 M$ sur 30 mois pour trois partenaires",
+   "texte": "Financement obtenu conjointement par THX Pharma, qui coordonne le projet, le Centre médical de l'Université Rush (Chicago) et l'Université de Milan, dans le cadre du Therapeutics Pipeline Program de la fondation. « Le budget global du projet s’élève à 1,8 million de dollars américains, réparti entre les trois partenaires » ; la part de THX Pharma n'est pas précisée. Le projet vise la preuve de concept préclinique de THN-ASO1, oligonucléotide antisens ciblant TFEB issu de la plateforme de la société. Il est mené en parallèle du projet PickASO, financé par Bpifrance, qui couvre le développement préclinique réglementaire de THN-ASO1 et la production de lots.",
+   "sources": [
+    "S208"
+   ],
+   "sources_libelle": [
+    "CP THX Pharma du 17/12/2026"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-17",
+      "cloture": 2.95,
+      "volume": 56699,
+      "variation_pct": -0.8,
+      "volume_vs_moy20": 1.6
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-18",
+      "cloture": 3.095,
+      "volume": 132943,
+      "variation_pct": 4.9,
+      "volume_vs_moy20": 3.6
+     }
+    ]
+   },
+   "majeur": true
+  },
+  {
    "id": "2026-12-31_echeance-recrutement-batten-1-02",
    "date": "2026-12-31",
    "date_affichee": "fin 2026",
@@ -8389,14 +8484,16 @@
    ],
    "statut": "echeance",
    "titre": "Échéance : premiers patients de la phase 3 Batten-1-02 attendus d'ici fin 2026 (début estimé en décembre 2026 au registre)",
-   "texte": "Annoncé dans les CP du 01/09, du 29/09 et du 22/10/2026, sous réserve des autorisations FDA, MHRA et CTIS. Le recrutement de la phase 3 avait été annoncé pour fin 2023 en mai 2023.",
+   "texte": "Annoncé dans les CP du 01/09, du 29/09 et du 22/10/2026, sous réserve des autorisations FDA, MHRA et CTIS. Le recrutement de la phase 3 avait été annoncé pour fin 2023 en mai 2023. Le registre européen porte un début d'essai aux Pays-Bas au 15/12/2026 (fiche publiée le 16/12/2026), sans notification de première visite d'un participant à cette date.",
    "sources": [
     "S171",
-    "S172"
+    "S172",
+    "S209"
    ],
    "sources_libelle": [
     "CP THX Pharma du 22/10/2026",
-    "Registre ClinicalTrials.gov, fiche NCT07882290 (publiée le 20/10/2026)"
+    "Registre ClinicalTrials.gov, fiche NCT07882290 (publiée le 20/10/2026)",
+    "Registre européen CTIS, fiche 2023-510533-29-00 (publiée le 16/12/2026)"
    ],
    "engagements": [],
    "liens": [
@@ -8560,7 +8657,7 @@
   {
    "sujet": "batten",
    "question": "Les agences (FDA, EMA) acceptent-elles la phase 3 à bras unique de Batten-1 comme essai d'enregistrement ?",
-   "etat": "Mai-juin 2023 : accords FDA et EMA annoncés sur une étude randomisée en double aveugle contre placebo d'environ 60 enfants de 4 à 16 ans sur 2 ans, plus une cohorte ouverte de 9 patients. Juillet 2024 : étude « optimisée » après les données à 18 mois. Septembre 2025 : « phase 3 européenne ouverte (~20 patients, 12 mois) ». 01/09/2026 : dépôts d'une étude à bras unique d'environ 27 enfants de 4 à 17 ans sur 52 semaines, comparée à l'histoire naturelle. Le DEU 2025 (29/04/2026) décrit encore une étude randomisée en double aveugle contre placebo d'« environ 76 patients » sur deux ans. La fiche primaire du registre (publiée le 20/10/2026) confirme l'étude à bras unique de 27 patients. Le protocole public (version 1.1 du 19/10/2026) explique le choix : un essai contre placebo « appeared unrealistic », notamment à cause de l'accès au miglustat hors autorisation aux États-Unis et de sa prise en charge dans trois pays nordiques. L'essai est autorisé dans six pays de l'UE (16-19/11/2026). Une autorisation d'essai ne vaut pas accord sur sa recevabilité pour une demande de mise sur le marché ; la fiche européenne mentionne un avis scientifique de l'EMA dont le contenu n'est pas public, et aucune pièce ne donne la position de la FDA. Le calcul d'effectif du protocole (section 8.10) repose sur une cohorte rétrospective non publiée de 25 enfants non traités et 13 traités et suppose un écart de 0,30 logMAR à 12 mois ; il conclut à 27 sujets par groupe pour 80 % de puissance, portés à 30 après une majoration de 10 %, alors que l'essai prévoit environ 27 enfants. Précédent dans une autre forme de la maladie : en avril 2017, l'EMA a recommandé l'autorisation de Brineura (CLN2) sur un essai à bras unique de 24 enfants comparé à l'histoire naturelle, « under exceptional circumstances » et avec des obligations après autorisation.",
+   "etat": "Mai-juin 2023 : accords FDA et EMA annoncés sur une étude randomisée en double aveugle contre placebo d'environ 60 enfants de 4 à 16 ans sur 2 ans, plus une cohorte ouverte de 9 patients. Juillet 2024 : étude « optimisée » après les données à 18 mois. Septembre 2025 : « phase 3 européenne ouverte (~20 patients, 12 mois) ». 01/09/2026 : dépôts d'une étude à bras unique d'environ 27 enfants de 4 à 17 ans sur 52 semaines, comparée à l'histoire naturelle. Le DEU 2025 (29/04/2026) décrit encore une étude randomisée en double aveugle contre placebo d'« environ 76 patients » sur deux ans. La fiche primaire du registre (publiée le 20/10/2026) confirme l'étude à bras unique de 27 patients. Le protocole public (version 1.1 du 19/10/2026) explique le choix : un essai contre placebo « appeared unrealistic », notamment à cause de l'accès au miglustat hors autorisation aux États-Unis et de sa prise en charge dans trois pays nordiques. L'essai est autorisé dans six pays de l'UE (16-19/11/2026). Une autorisation d'essai ne vaut pas accord sur sa recevabilité pour une demande de mise sur le marché ; la fiche européenne mentionne un avis scientifique de l'EMA dont le contenu n'est pas public, et aucune pièce ne donne la position de la FDA. Le calcul d'effectif du protocole (section 8.10) repose sur une cohorte rétrospective non publiée de 25 enfants non traités et 13 traités et suppose un écart de 0,30 logMAR à 12 mois ; il conclut à 27 sujets par groupe pour 80 % de puissance, portés à 30 après une majoration de 10 %, alors que l'essai prévoit environ 27 enfants. Précédent dans une autre forme de la maladie : en avril 2017, l'EMA a recommandé l'autorisation de Brineura (CLN2) sur un essai à bras unique de 24 enfants comparé à l'histoire naturelle, « under exceptional circumstances » et avec des obligations après autorisation. 15/12/2026 : le registre européen porte un début d'essai aux Pays-Bas ; la fiche américaine reste « Not yet recruiting ».",
    "attendu": "Autorisations FDA et MHRA ; compte rendu d'une interaction avec la FDA ou l'EMA sur le nouveau design ; communiqué de la société.",
    "sources": [
     "S102",
@@ -8573,7 +8670,8 @@
     "S157",
     "S176",
     "S177",
-    "S203"
+    "S203",
+    "S209"
    ]
   },
   {
@@ -11001,6 +11099,35 @@
    "archive": "integral",
    "note": "Information réglementée déposée à l'AMF (DILA) ; texte intégral archivé.",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S208",
+   "date_source": "2026-12-17",
+   "type": "CP",
+   "reference": "CP THX Pharma (ex-Theranexus) du 17/12/2026 : « THX Pharma, le Centre médical de l'Université Rush et l'Université de Milan obtiennent le soutien de la Fondation Michael J. Fox pour faire progresser la recherche sur les oligonucléotides antisens dans le traitement de la maladie de Parkinson » (Informations privilégiées)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/12/FCACT082736_20261217.pdf",
+   "archive": "integral",
+   "note": "Relevé automatiquement par la veille AMF le 17/12/2026 (API info-financière, DILA/AMF). PDF : textes/pdf/AMF_2026-12-17_FCACT082736_20261217.pdf ; texte : textes/S208.txt. Diffuseur : ACT.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S209",
+   "date_source": "2026-12-16",
+   "type": "registre",
+   "reference": "Registre européen CTIS, fiche 2023-510533-29-00 (publiée le 16/12/2026) : début de l'essai notifié aux Pays-Bas au 15/12/2026",
+   "url": "https://euclinicaltrials.eu/ctis-public/view/2023-510533-29-00",
+   "archive": "integral",
+   "note": "Relevé le 22/12/2026 par l'interface publique du registre (ctis-public-api/retrieve) ; extrait archivé, relevé complet dans textes/lus/R1222_ctis.txt.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S210",
+   "date_source": "2014-04-16",
+   "type": "officiel",
+   "reference": "Règlement (UE) n° 536/2014 relatif aux essais cliniques de médicaments à usage humain, articles 2 (définition du début d'un essai) et 36 (notifications)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32014R0536",
+   "archive": "reference",
+   "note": "Articles relus le 22/12/2026 sur la copie en anglais de legislation.gov.uk"
   }
  ],
  "lieux": [],
@@ -13327,7 +13454,28 @@
    "2026-11-16",
    "2026-11-17",
    "2026-11-18",
-   "2026-11-19"
+   "2026-11-19",
+   "2026-11-20",
+   "2026-11-23",
+   "2026-11-24",
+   "2026-11-25",
+   "2026-11-26",
+   "2026-11-27",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
   ],
   "cloture": [
    15.6,
@@ -15648,7 +15796,28 @@
    3.27,
    3.175,
    3.21,
-   3.22
+   3.22,
+   2.97,
+   2.97,
+   3.07,
+   2.98,
+   3.0,
+   3.075,
+   3.04,
+   3.065,
+   3.15,
+   3.07,
+   3.07,
+   3.0,
+   2.98,
+   3.0,
+   3.06,
+   3.0,
+   2.97,
+   2.99,
+   2.975,
+   2.95,
+   3.095
   ],
   "volume": [
    7559,
@@ -17969,7 +18138,28 @@
    47821,
    28577,
    29469,
-   33254
+   33254,
+   85934,
+   67388,
+   56978,
+   17991,
+   36815,
+   40982,
+   20299,
+   17185,
+   34334,
+   15695,
+   37860,
+   32293,
+   38409,
+   52565,
+   52335,
+   23928,
+   18494,
+   23931,
+   18215,
+   56699,
+   132943
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
