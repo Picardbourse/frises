@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-01",
- "mis_a_jour": "2026-12-01T17:39",
- "arrete_au": "2026-12-01",
+ "genere_le": "2026-12-22",
+ "mis_a_jour": "2026-12-22T17:12",
+ "arrete_au": "2026-12-22",
  "version_provisoire": false,
  "config": {
   "code": "vusion",
@@ -69,8 +69,8 @@
   "lectures": []
  },
  "nb": {
-  "evenements": 141,
-  "sources": 172
+  "evenements": 144,
+  "sources": 181
  },
  "evenements": [
   {
@@ -4468,26 +4468,6 @@
    "majeur": false
   },
   {
-   "id": "2026-07-15_new-jersey",
-   "date": "2026-07-15",
-   "date_affichee": "juil. 2026",
-   "sujets": [
-    "usa"
-   ],
-   "statut": "doc",
-   "titre": "New Jersey : moratoire d'un an sur les nouvelles étiquettes électroniques",
-   "texte": "Fair Price Protection Act signé par la gouverneure : moratoire d'un an sur les nouvelles installations. Selon Fortune, Walmart vise environ 2 300 magasins américains d'ici la fin de l'année et juge la réaction excessive (Fortune, article non archivé). Aucune déclaration de Vusion trouvée. Date exacte de signature à préciser.",
-   "sources": [
-    "S062"
-   ],
-   "sources_libelle": [
-    "Invidis, 27/07/2026 : « US Retail: Electronic Shelf Labels Under Fire » ; Fortune, 15/09/2"
-   ],
-   "engagements": [],
-   "liens": [],
-   "majeur": false
-  },
-  {
    "id": "2026-07-16_arema-italie",
    "date": "2026-07-16",
    "date_affichee": "16 au 29 juil. 2026",
@@ -4544,6 +4524,52 @@
       "volume": 58400,
       "variation_pct": 1.4,
       "volume_vs_moy20": 1.0
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-07-23_new-jersey",
+   "date": "2026-07-23",
+   "date_affichee": "23 juil. 2026",
+   "sujets": [
+    "usa"
+   ],
+   "statut": "doc",
+   "titre": "New Jersey : moratoire d'un an sur les nouvelles étiquettes électroniques",
+   "texte": "Fair Price Protection Act (P.L. 2026, c. 55), « Approved July 23, 2026 » : « there shall be a one-year moratorium on the new use of electronic shelf labels in this State ». La réparation et le remplacement d'étiquettes déjà en service dans le même établissement restent permis (section 4.b). La section 4 prend effet « on the first day of the seventh month next following the date of enactment », soit le 1er février 2027 (calcul). Selon Fortune, Walmart vise environ 2 300 magasins américains d'ici la fin de l'année et juge la réaction excessive (Fortune, article non archivé). Vusion mentionne ces textes dans son rapport semestriel 2026 (facteur de risque 2.1.3.5) : son équipe Affaires publiques est « fortement mobilisée sur le terrain afin d’expliquer nos technologies et de prévenir l’adoption d’éventuelles interdictions ou de moratoires concernant les étiquettes électroniques ».",
+   "sources": [
+    "S182",
+    "S062",
+    "S078"
+   ],
+   "sources_libelle": [
+    "État du New Jersey, P.L. 2026, c. 55 (texte promulgué)",
+    "Invidis, 27/07/2026 ; Fortune, 15/09/2026",
+    "Vusion, rapport financier semestriel 2026"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-07-23",
+      "cloture": 126.0,
+      "volume": 24902,
+      "variation_pct": 0.0,
+      "volume_vs_moy20": 0.4
+     },
+     {
+      "role": "suivante",
+      "date": "2026-07-24",
+      "cloture": 129.9,
+      "volume": 30495,
+      "variation_pct": 3.1,
+      "volume_vs_moy20": 0.5
      }
     ]
    },
@@ -6459,7 +6485,158 @@
    ],
    "engagements": [],
    "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-11-30",
+      "cloture": 145.3,
+      "volume": 138204,
+      "variation_pct": -6.3,
+      "volume_vs_moy20": 2.0
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-01",
+      "cloture": 143.5,
+      "volume": 68645,
+      "variation_pct": -1.2,
+      "volume_vs_moy20": 1.0
+     }
+    ]
+   },
    "majeur": true
+  },
+  {
+   "id": "2026-11-30_droits-de-vote",
+   "date": "2026-11-30",
+   "date_affichee": "30 nov. 2026 (CP du 07/12)",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Capital au 30/11/2026 : 17 014 463 actions, dont 262 637 auto-détenues",
+   "texte": "17 014 463 actions et droits de vote théoriques (inchangé depuis le 31/10), dont 262 637 actions auto-détenues (environ 1,5 % du capital), soit 16 751 826 droits de vote exerçables. L'auto-détention augmente de 11 427 actions sur le mois (251 210 au 31/10) ; le communiqué n'en donne pas la raison.",
+   "sources": [
+    "S174"
+   ],
+   "sources_libelle": [
+    "CP Vusion du 07/12/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-10-31_droits-de-vote"
+    }
+   ],
+   "majeur": true
+  },
+  {
+   "id": "2026-12-02_sesim-sous-10",
+   "date": "2026-12-02",
+   "date_affichee": "2 déc. 2026",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "SESIM, holding du management, passe sous 10 % du capital : 8,52 % après un échange de titres",
+   "texte": "SESIM déclare à l'AMF avoir franchi en baisse, le 02/12/2026, les seuils de 10 % du capital et des droits de vote de VusionGroup ; elle détient 1 449 347 actions, soit 8,52 % (10,29 % au 31/12/2025 selon le document d'enregistrement universel). Le franchissement résulte d'un échange d'actions SESIM contre des actions VusionGroup, au bénéfice de certains actionnaires de SESIM (« employés, anciens employés, administrateur »), dans le cadre d'une réduction du capital de SESIM « approuvée en décembre 2025 et mise en œuvre le 2 décembre 2026 » : 283 900 actions VusionGroup remises, à raison d'environ 19,5 actions SESIM pour une. L'opération, hors marché, est déclarée au prix de 11,28 € par action SESIM. Franck Moison, administrateur, reçoit 6 169 actions VusionGroup contre 120 000 actions SESIM. Selon l'avis, « le président directeur général et les deux directeurs généraux adjoints n'ont pas pris part à cette opération et se sont par conséquent renforcés au sein du capital de SESIM ».",
+   "sources": [
+    "S175",
+    "S181",
+    "S176",
+    "S177",
+    "S077"
+   ],
+   "sources_libelle": [
+    "AMF, avis n° 226C2300 du 08/12/2026",
+    "AMF, avis n° 226C2300 (copie de l'archive DILA, déposée le 17/12/2026)",
+    "AMF (BDIF), déclaration n° 2026DD1164701",
+    "AMF (BDIF), déclaration n° 2026DD1164704",
+    "Document d'enregistrement universel 2025"
+   ],
+   "engagements": [],
+   "liens": [],
+   "revele_le": "2026-12-08",
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-02",
+      "cloture": 145.0,
+      "volume": 36602,
+      "variation_pct": 1.0,
+      "volume_vs_moy20": 0.5
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-03",
+      "cloture": 140.1,
+      "volume": 48766,
+      "variation_pct": -3.4,
+      "volume_vs_moy20": 0.7
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-12-16_vad-synthese",
+   "date": "2026-12-16",
+   "date_affichee": "16 déc. 2026",
+   "sujets": [
+    "vad"
+   ],
+   "statut": "doc",
+   "titre": "Positions courtes publiées : cinq détenteurs à 0,5 % ou plus",
+   "texte": "Au 16/12/2026, dernières positions publiées encore ouvertes : Pertento 1,25 % (au 02/12, contre 1,05 % au 09/03), Brooklands 0,61 % (au 18/11), Squarepoint 0,60 % (au 15/12 ; première déclaration à 0,52 % au 20/11), Wellington 0,55 % (au 22/05) et JPMorgan Asset Management (UK) 0,50 % (au 15/12). Depuis la synthèse du 02/10, trois détenteurs sont passés sous le seuil de publication de 0,5 % : Two Sigma (0,49 % au 16/10), D. E. Shaw (0,46 % au 21/10) et Davidson Kempner (0,45 % au 21/10). Les positions inférieures à 0,5 % ne sont pas publiées. Déclarations établies sous la responsabilité des déclarants.",
+   "sources": [
+    "S178",
+    "S179",
+    "S180",
+    "S068"
+   ],
+   "sources_libelle": [
+    "Registre AMF des positions courtes nettes, consulté le 16/12/2026",
+    "AMF (BDIF), déclaration n° 2026E1166359",
+    "AMF (BDIF), déclaration n° 2026E1166488",
+    "Registre AMF des positions courtes nettes, export du 09/10/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-10-02_vad-synthese"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-16",
+      "cloture": 147.0,
+      "volume": 50012,
+      "variation_pct": 1.7,
+      "volume_vs_moy20": 0.8
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-17",
+      "cloture": 153.5,
+      "volume": 82092,
+      "variation_pct": 4.4,
+      "volume_vs_moy20": 1.5
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2027-01-05_pricer-fin-offre",
@@ -6517,7 +6694,7 @@
   {
    "sujet": "usa",
    "question": "Quel est le statut des textes américains visant les étiquettes électroniques ?",
-   "etat": "H.R.4966 et S.3892 sont au stade du dépôt ; le New Jersey a adopté un moratoire d'un an ; le Maryland vise la tarification personnalisée, pas les étiquettes. Aucune déclaration de Vusion sur ce sujet n'est retrouvée.",
+   "etat": "H.R.4966 et S.3892 sont au stade du dépôt ; le New Jersey a adopté un moratoire d'un an (loi du 23/07/2026, effet au 01/02/2027) ; le Maryland vise la tarification personnalisée, pas les étiquettes. Vusion cite ces textes comme facteur de risque dans son rapport semestriel 2026.",
    "attendu": "Le suivi législatif (congress.gov) et une communication de la société."
   },
   {
@@ -6534,14 +6711,15 @@
   {
    "sujet": "gouv",
    "question": "Quels mouvements d'actionnaires depuis fin 2025 ?",
-   "etat": "Au 31/12/2025 : BOE 23,79 %, SESIM 10,29 %, LAC I 7,78 %, groupe E Ink 5,74 % (document d'enregistrement universel) ; Walmart conserve 1 111 200 bons (environ 6,5 % du capital). En avril 2026, The Glasshouse SA (liée à l'administrateur P. Brabeck-Letmathe) achète 80 000 actions ; la société a racheté 148 304 actions au 14/09/2026. Aucune déclaration de franchissement de seuil postérieure n'est encore rattachée. La page FAQ du site investisseurs (consultée le 12/10/2026, pourcentages non datés) indique BOE 24,0 %, SESIM 10,4 %, Bpifrance (LAC 1) 7,8 %, E Ink 5,8 % et Qualcomm 1,9 %, soit « environ 50% du capital » flottant, pour 16 873 382 actions au 30/06/2026. La FAQ du 02/10/2026 donne BOE à 23,8 % au 30/06/2026, dirigeants et salariés à environ 14 %, et annonce une prochaine fenêtre de liquidité de SESIM.",
-   "attendu": "Les déclarations AMF de franchissement de seuils 2026.",
+   "etat": "Au 31/12/2025 : BOE 23,79 %, SESIM 10,29 %, LAC I 7,78 %, groupe E Ink 5,74 % (document d'enregistrement universel) ; Walmart conserve 1 111 200 bons (environ 6,5 % du capital). En avril 2026, The Glasshouse SA (liée à l'administrateur P. Brabeck-Letmathe) achète 80 000 actions ; la société a racheté 148 304 actions au 14/09/2026. Le 02/12/2026, SESIM passe sous 10 % et déclare 8,52 % (avis AMF du 08/12/2026). La page FAQ du site investisseurs (consultée le 12/10/2026, pourcentages non datés) indique BOE 24,0 %, SESIM 10,4 %, Bpifrance (LAC 1) 7,8 %, E Ink 5,8 % et Qualcomm 1,9 %, soit « environ 50% du capital » flottant, pour 16 873 382 actions au 30/06/2026. La FAQ du 02/10/2026 donne BOE à 23,8 % au 30/06/2026, dirigeants et salariés à environ 14 %, et annonce une prochaine fenêtre de liquidité de SESIM.",
+   "attendu": "Les autres déclarations AMF de franchissement de seuils.",
    "sources": [
     "S077",
     "S079",
     "S065",
     "S105",
-    "S106"
+    "S106",
+    "S175"
    ]
   },
   {
@@ -8317,6 +8495,96 @@
    "archive": "extrait",
    "note": "",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S174",
+   "date_source": "2026-12-07",
+   "type": "CP",
+   "reference": "CP VusionGroup du 07/12/2026 : « Information relative au nombre total de droits de vote et d'actions composant le capital social » (Total du nombre de droits de vote et du capital)",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/ACT/2026/12/FCACT082573_20261207.pdf",
+   "archive": "integral",
+   "note": "Relevé automatiquement par la veille AMF le 07/12/2026 (API info-financière, DILA/AMF). PDF : textes/pdf/AMF_2026-12-07_FCACT082573_20261207.pdf ; texte : textes/S174.txt. Diffuseur : ACT.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S175",
+   "date_source": "2026-12-08",
+   "type": "officiel",
+   "reference": "AMF : avis n° 226C2300 du 08/12/2026, déclaration de franchissement de seuils (SESIM, VusionGroup)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/226C2300/AE33A81C7B99E910AF341B5D380B698760621366DD51A50920E549988127316E.pdf",
+   "archive": "integral",
+   "note": "Lue à l'écran sur le PDF de l'AMF le 16/12/2026 (passages utiles transcrits).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S176",
+   "date_source": "2026-12-08",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclaration des dirigeants n° 2026DD1164701 (SESIM, échange du 02/12/2026)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026DD1164701/F093062C21D0E3A1A502380C65264A8B3642AFECC018674871384FA194AC2A31.pdf",
+   "archive": "integral",
+   "note": "Lue à l'écran sur le PDF de l'AMF le 16/12/2026 (passages utiles transcrits).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S177",
+   "date_source": "2026-12-08",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclaration des dirigeants n° 2026DD1164704 (F. Moison, administrateur, échange du 02/12/2026)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026DD1164704/5536E4745EF41CC09B214335830470344404F65AA33A9DBB0815B6B42445E217.pdf",
+   "archive": "integral",
+   "note": "Lue à l'écran sur le PDF de l'AMF le 16/12/2026 (passages utiles transcrits).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S178",
+   "date_source": "2026-12-16",
+   "type": "registre",
+   "reference": "Registre AMF des positions courtes nettes (VusionGroup), données ouvertes consultées le 16/12/2026",
+   "url": "https://www.data.gouv.fr/fr/datasets/historique-des-positions-courtes-nettes-sur-actions-rendues-publiques-depuis-le-1er-novembre-2012/",
+   "archive": "integral",
+   "note": "Lu par l'API tabulaire de data.gouv.fr le 16/12/2026 (204 lignes pour l'ISIN) ; lignes utiles seulement. Les déclarations publiées le 16/12 n'y figurent pas encore (voir S179 et S180).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S179",
+   "date_source": "2026-12-16",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclaration de position courte nette n° 2026E1166359 (Squarepoint, 0,60 % au 15/12/2026)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026E1166359/8C33CE71F0377AE6B0F9E36584791801F8F6E6A4D83AC16E3E40DEBF16477C31.pdf",
+   "archive": "integral",
+   "note": "Lue à l'écran sur le PDF de l'AMF le 16/12/2026 (passages utiles transcrits). Positions voisines du même déclarant, lues aussi : 0,60 % au 11/12 (2026E1165870) et 0,59 % au 14/12 (2026E1166242).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S180",
+   "date_source": "2026-12-16",
+   "type": "officiel",
+   "reference": "AMF (BDIF) : déclaration de position courte nette n° 2026E1166488 (JPMorgan Asset Management (UK), 0,50 % au 15/12/2026)",
+   "url": "https://bdif.amf-france.org/back/api/v1/documents/2026/2026E1166488/33B840F484011E9412749B169A8ACC8F039F1BC1258BE6B391D124F21971C0E8.pdf",
+   "archive": "integral",
+   "note": "Lue à l'écran sur le PDF de l'AMF le 16/12/2026 (passages utiles transcrits).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S181",
+   "date_source": "2026-12-08",
+   "type": "officiel",
+   "reference": "AMF : avis n° 226C2300 du 08/12/2026, déclaration de franchissement de seuils (SESIM, VusionGroup) — copie de l'archive DILA, déposée le 17/12/2026",
+   "url": "https://echanges.dila.gouv.fr/OPENDATA/AMF/307/8888/01/FC307669424_20261217.pdf",
+   "archive": "integral",
+   "note": "Relevé automatiquement par la veille AMF le 17/12/2026 (API info-financière, DILA/AMF). PDF : textes/pdf/AMF_2026-12-17_FC307669424_20261217.pdf ; texte : textes/S181.txt. Diffuseur : 307. Même avis que S175 (lien AMF) ; texte intégral archivé.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S182",
+   "date_source": "2026-07-23",
+   "type": "officiel",
+   "reference": "État du New Jersey : P.L. 2026, c. 55, « Fair Price Protection Act » (texte promulgué, « Approved July 23, 2026 »)",
+   "url": "https://pub.njleg.gov/Bills/2026/PL26/55_.HTM",
+   "archive": "integral",
+   "note": "Texte officiel de la législature du New Jersey, lu en entier le 22/12/2026 (récupéré par l'action du dépôt) ; texte archivé dans textes/S182.txt.",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -8381,7 +8649,7 @@
    "precision": "region",
    "type": "institution",
    "evenements": [
-    "2026-07-15_new-jersey"
+    "2026-07-23_new-jersey"
    ]
   },
   {
@@ -10351,7 +10619,22 @@
    "2026-11-24",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30",
+   "2026-12-01",
+   "2026-12-02",
+   "2026-12-03",
+   "2026-12-04",
+   "2026-12-07",
+   "2026-12-08",
+   "2026-12-09",
+   "2026-12-10",
+   "2026-12-11",
+   "2026-12-14",
+   "2026-12-15",
+   "2026-12-16",
+   "2026-12-17",
+   "2026-12-18"
   ],
   "cloture": [
    35.8,
@@ -11867,7 +12150,22 @@
    145.8,
    147.1,
    158.5,
-   155.1
+   155.1,
+   145.3,
+   143.5,
+   145.0,
+   140.1,
+   139.6,
+   142.0,
+   142.3,
+   140.6,
+   139.1,
+   143.9,
+   143.0,
+   144.5,
+   147.0,
+   153.5,
+   166.5
   ],
   "volume": [
    14641,
@@ -13383,7 +13681,22 @@
    37490,
    42208,
    93077,
-   38434
+   38434,
+   138204,
+   68645,
+   36602,
+   48766,
+   86391,
+   47568,
+   42640,
+   43259,
+   39473,
+   36075,
+   41163,
+   24139,
+   50012,
+   82092,
+   158593
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
