@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-23",
- "mis_a_jour": "2026-12-23T07:52",
+ "mis_a_jour": "2026-12-23T08:04",
  "arrete_au": "2026-12-23",
  "version_provisoire": false,
  "config": {
@@ -81,7 +81,7 @@
  },
  "nb": {
   "evenements": 228,
-  "sources": 319
+  "sources": 320
  },
  "evenements": [
   {
@@ -10231,21 +10231,24 @@
    "date": "2026-12-16",
    "date_affichee": "16 déc. 2026",
    "sujets": [
-    "res"
+    "res",
+    "gouv"
    ],
    "statut": "doc",
    "titre": "Filiales britanniques : comptes au 30/06/2026 déposés au registre ; 2CRSi UK passe d'une perte de 416 406 £ à un bénéfice de 362 013 £",
-   "texte": "Les trois filiales britanniques de 2CRSi déposent le 16/12/2026 au registre des sociétés (Companies House) leurs comptes de l'exercice clos le 30/06/2026, approuvés le 04/12/2026 et audités par JT Accountants Ltd (Manchester), avec une opinion sans réserve pour chacune. Les comptes de l'exercice précédent avaient été déposés les 10/05 et 05/07/2026. 2CRSi UK Ltd (Manchester, gamme « edge ») : chiffre d'affaires de 2 456 642 £ (1 237 353 £ un an plus tôt), dont 2 029 890 £ au Royaume-Uni ; résultat d'exploitation de +402 771 £ (−403 166 £) ; résultat net de +362 013 £ (−416 406 £) ; trésorerie de 694 314 £ (60 433 £) ; capitaux propres de +307 051 £ (−54 962 £) ; 16 salariés en moyenne (17) ; dettes envers le groupe de 153 619 £ à moins d'un an et de 666 105 £ à plus d'un an (75 199 £ et 201 865 £). Le rapport stratégique écrit : « Turnover increased to £2.46 million from £1.24 million in the prior year ». Le rapport financier annuel 2025-26 de 2CRSi avait activé 192 k€ de déficits fiscaux de cette filiale, « dont le retour aux bénéfices rend la récupération probable » (note 3.8.1). 2CRSi Ltd, société mère de 2CRSi UK à laquelle elle loue des machines : loyers de 63 638 £, intérêts dus de 160 384 £, perte de 232 743 £ (82 477 £). 2CRSi London Ltd : résultat de 4 825 £ ; selon la note 9, « The remaining balance of sale proceeds of £148,000 were received from the purchaser of the entity's investment in Boston Ltd in October 2026. No more proceeds are expected. » Montants relevés sur les documents numérisés du registre et relus sur l'image des pages.",
+   "texte": "Les trois filiales britanniques de 2CRSi déposent le 16/12/2026 au registre des sociétés (Companies House) leurs comptes de l'exercice clos le 30/06/2026, approuvés le 04/12/2026 et audités par JT Accountants Ltd (Manchester), avec une opinion sans réserve pour chacune. Les comptes de l'exercice précédent avaient été déposés les 10/05 et 05/07/2026. 2CRSi UK Ltd (Manchester, gamme « edge ») : chiffre d'affaires de 2 456 642 £ (1 237 353 £ un an plus tôt), dont 2 029 890 £ au Royaume-Uni ; résultat d'exploitation de +402 771 £ (−403 166 £) ; résultat net de +362 013 £ (−416 406 £) ; trésorerie de 694 314 £ (60 433 £) ; capitaux propres de +307 051 £ (−54 962 £) ; 16 salariés en moyenne (17) ; dettes envers le groupe de 153 619 £ à moins d'un an et de 666 105 £ à plus d'un an (75 199 £ et 201 865 £). Le rapport stratégique écrit : « Turnover increased to £2.46 million from £1.24 million in the prior year ». Le rapport financier annuel 2025-26 de 2CRSi avait activé 192 k€ de déficits fiscaux de cette filiale, « dont le retour aux bénéfices rend la récupération probable » (note 3.8.1). 2CRSi Ltd, société mère de 2CRSi UK à laquelle elle loue des machines : loyers de 63 638 £, intérêts dus de 160 384 £, perte de 232 743 £ (82 477 £). 2CRSi London Ltd : résultat de 4 825 £ ; selon la note 9, « The remaining balance of sale proceeds of £148,000 were received from the purchaser of the entity's investment in Boston Ltd in October 2026. No more proceeds are expected. » Le registre indique par ailleurs que le mandat d'administrateur de M. Paul Wilmouth chez 2CRSi Ltd, commencé le 29/03/2018, a pris fin le 01/11/2026 (déclaration déposée le 30/11/2026) ; MM. Alain Wilmouth et Phillip Thompson et la société Holding Alain Wilmouth y restent administrateurs. Montants relevés sur les documents numérisés du registre et relus sur l'image des pages.",
    "sources": [
     "S331",
     "S332",
     "S333",
+    "S334",
     "S173"
    ],
    "sources_libelle": [
     "Companies House, comptes de 2CRSi UK Ltd au 30/06/2026",
     "Companies House, comptes de 2CRSi Ltd au 30/06/2026",
     "Companies House, comptes de 2CRSi London Ltd au 30/06/2026",
+    "Companies House, 2CRSi Ltd, page des administrateurs",
     "Rapport financier annuel 2025-26, note 3.8.1"
    ],
    "engagements": [],
@@ -14315,6 +14318,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/12301597/filing-history",
    "archive": "integral",
    "note": "Relevé dans textes/S333.txt ; PDF du registre : textes/pdf/X_ch_2crsi_london_comptes_2026.pdf (document numérisé ; notes 8 et 9 relues sur image).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S334",
+   "date_source": "2026-11-30",
+   "type": "registre",
+   "reference": "Companies House : 2CRSI LTD (n° 11283455), page « Officers » relevée le 23/12/2026 et formulaire TM01 déposé le 30/11/2026 (« Termination of appointment of Paul Wilmouth as a director on 1 November 2026 »)",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/11283455/officers",
+   "archive": "integral",
+   "note": "Relevé dans textes/S334.txt (dates de naissance et adresses de correspondance non reproduites). Pages lues le 23/12/2026 : textes/lus/X_ch_2crsi_ltd_officers_20261223.txt et X_ch_2crsi_ltd_20261223.txt.",
    "texte_archive": "sources_textes.json"
   }
  ],
