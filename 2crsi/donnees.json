@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-18",
- "mis_a_jour": "2026-12-18T17:55",
- "arrete_au": "2026-12-18",
+ "genere_le": "2026-12-23",
+ "mis_a_jour": "2026-12-23T07:52",
+ "arrete_au": "2026-12-23",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 227,
-  "sources": 316
+  "evenements": 228,
+  "sources": 319
  },
  "evenements": [
   {
@@ -10227,6 +10227,54 @@
    "majeur": true
   },
   {
+   "id": "2026-12-16_filiales-britanniques-comptes",
+   "date": "2026-12-16",
+   "date_affichee": "16 déc. 2026",
+   "sujets": [
+    "res"
+   ],
+   "statut": "doc",
+   "titre": "Filiales britanniques : comptes au 30/06/2026 déposés au registre ; 2CRSi UK passe d'une perte de 416 406 £ à un bénéfice de 362 013 £",
+   "texte": "Les trois filiales britanniques de 2CRSi déposent le 16/12/2026 au registre des sociétés (Companies House) leurs comptes de l'exercice clos le 30/06/2026, approuvés le 04/12/2026 et audités par JT Accountants Ltd (Manchester), avec une opinion sans réserve pour chacune. Les comptes de l'exercice précédent avaient été déposés les 10/05 et 05/07/2026. 2CRSi UK Ltd (Manchester, gamme « edge ») : chiffre d'affaires de 2 456 642 £ (1 237 353 £ un an plus tôt), dont 2 029 890 £ au Royaume-Uni ; résultat d'exploitation de +402 771 £ (−403 166 £) ; résultat net de +362 013 £ (−416 406 £) ; trésorerie de 694 314 £ (60 433 £) ; capitaux propres de +307 051 £ (−54 962 £) ; 16 salariés en moyenne (17) ; dettes envers le groupe de 153 619 £ à moins d'un an et de 666 105 £ à plus d'un an (75 199 £ et 201 865 £). Le rapport stratégique écrit : « Turnover increased to £2.46 million from £1.24 million in the prior year ». Le rapport financier annuel 2025-26 de 2CRSi avait activé 192 k€ de déficits fiscaux de cette filiale, « dont le retour aux bénéfices rend la récupération probable » (note 3.8.1). 2CRSi Ltd, société mère de 2CRSi UK à laquelle elle loue des machines : loyers de 63 638 £, intérêts dus de 160 384 £, perte de 232 743 £ (82 477 £). 2CRSi London Ltd : résultat de 4 825 £ ; selon la note 9, « The remaining balance of sale proceeds of £148,000 were received from the purchaser of the entity's investment in Boston Ltd in October 2026. No more proceeds are expected. » Montants relevés sur les documents numérisés du registre et relus sur l'image des pages.",
+   "sources": [
+    "S331",
+    "S332",
+    "S333",
+    "S173"
+   ],
+   "sources_libelle": [
+    "Companies House, comptes de 2CRSi UK Ltd au 30/06/2026",
+    "Companies House, comptes de 2CRSi Ltd au 30/06/2026",
+    "Companies House, comptes de 2CRSi London Ltd au 30/06/2026",
+    "Rapport financier annuel 2025-26, note 3.8.1"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-16",
+      "cloture": 18.81,
+      "volume": 150816,
+      "variation_pct": -2.7,
+      "volume_vs_moy20": 0.4
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-17",
+      "cloture": 19.6,
+      "volume": 208048,
+      "variation_pct": 4.2,
+      "volume_vs_moy20": 0.6
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
    "id": "2026-12-17_ag-2026",
    "date": "2026-12-17",
    "date_affichee": "17 déc. 2026",
@@ -10292,6 +10340,14 @@
       "volume": 208048,
       "variation_pct": 4.2,
       "volume_vs_moy20": 0.6
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-18",
+      "cloture": 16.94,
+      "volume": 662398,
+      "variation_pct": -13.6,
+      "volume_vs_moy20": 1.9
      }
     ]
    },
@@ -10333,6 +10389,14 @@
       "volume": 208048,
       "variation_pct": 4.2,
       "volume_vs_moy20": 0.6
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-18",
+      "cloture": 16.94,
+      "volume": 662398,
+      "variation_pct": -13.6,
+      "volume_vs_moy20": 1.9
      }
     ]
    },
@@ -14222,6 +14286,36 @@
    "archive": "integral",
    "note": "Extrait (point 2) dans textes/S330.txt ; document en ligne au plus tard le 11/12/2026.",
    "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S331",
+   "date_source": "2026-12-16",
+   "type": "registre",
+   "reference": "Companies House : 2CRSI UK LTD (n° 04750746), « Full accounts made up to 30 June 2026 » (22 pages), approuvés le 04/12/2026, déposés le 16/12/2026",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/04750746/filing-history",
+   "archive": "integral",
+   "note": "Relevé dans textes/S331.txt ; PDF du registre : textes/pdf/X_ch_2crsi_uk_comptes_2026.pdf (document numérisé, lu par reconnaissance de caractères ; montants cités relus sur image, p. 3, 15 et 18 du document).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S332",
+   "date_source": "2026-12-16",
+   "type": "registre",
+   "reference": "Companies House : 2CRSI LTD (n° 11283455), « Full accounts made up to 30 June 2026 » (19 pages), approuvés le 04/12/2026, déposés le 16/12/2026",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/11283455/filing-history",
+   "archive": "integral",
+   "note": "Relevé dans textes/S332.txt ; PDF du registre : textes/pdf/X_ch_2crsi_ltd_comptes_2026.pdf (document numérisé ; compte de résultat relu sur image).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S333",
+   "date_source": "2026-12-16",
+   "type": "registre",
+   "reference": "Companies House : 2CRSI LONDON LIMITED (n° 12301597), « Full accounts made up to 30 June 2026 » (18 pages), approuvés le 04/12/2026, déposés le 16/12/2026",
+   "url": "https://find-and-update.company-information.service.gov.uk/company/12301597/filing-history",
+   "archive": "integral",
+   "note": "Relevé dans textes/S333.txt ; PDF du registre : textes/pdf/X_ch_2crsi_london_comptes_2026.pdf (document numérisé ; notes 8 et 9 relues sur image).",
+   "texte_archive": "sources_textes.json"
   }
  ],
  "lieux": [
@@ -16139,7 +16233,10 @@
    "2026-12-14",
    "2026-12-15",
    "2026-12-16",
-   "2026-12-17"
+   "2026-12-17",
+   "2026-12-18",
+   "2026-12-21",
+   "2026-12-22"
   ],
   "cloture": [
    5.37,
@@ -17669,7 +17766,10 @@
    19.1,
    19.33,
    18.81,
-   19.6
+   19.6,
+   16.94,
+   17.52,
+   17.48
   ],
   "volume": [
    217653,
@@ -19199,7 +19299,10 @@
    122305,
    85413,
    150816,
-   208048
+   208048,
+   662398,
+   243836,
+   116585
   ]
  },
  "fichier_textes": "sources_textes.json : texte archivé de chaque source (intégral ou extrait selon le champ archive), par identifiant"
