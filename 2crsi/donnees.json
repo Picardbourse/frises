@@ -22,7 +22,7 @@
  },
  "page": "index.html",
  "genere_le": "2026-12-23",
- "mis_a_jour": "2026-12-23T08:04",
+ "mis_a_jour": "2026-12-23T12:21",
  "arrete_au": "2026-12-23",
  "version_provisoire": false,
  "config": {
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 228,
-  "sources": 320
+  "evenements": 229,
+  "sources": 321
  },
  "evenements": [
   {
@@ -10406,6 +10406,33 @@
    "majeur": false
   },
   {
+   "id": "2026-12-23_aether-socomec",
+   "date": "2026-12-23",
+   "date_affichee": "23 déc. 2026",
+   "sujets": [
+    "aether"
+   ],
+   "statut": "doc",
+   "titre": "Æther Infrastructures présente Socomec Group comme partenaire : onduleurs, batteries et supervision des racks sur FR-SXB2",
+   "texte": "Quatrième post de la série « Une semaine, un partenaire » de la page LinkedIn d'Æther Infrastructures. Le troisième, début décembre, annonçait : « Rendez-vous la semaine prochaine pour découvrir un nouveau partenaire d'ÆTHER. » Le post présente Socomec Group, « spécialiste de la disponibilité, du contrôle et de la performance de l’énergie électrique, partenaire d'ÆTHER », groupe industriel familial « fondé en Alsace en 1922 ». « Sur FR-SXB2, Socomec Group intervient sur trois fronts » : « La continuité électrique avec ses onduleurs (UPS) », « La flexibilité énergétique avec le stockage par batteries (BESS) », « La supervision en continu des consommations des racks IT avec Digiware. » Ses équipes, « basées à moins de 40 km du site, accompagnent le projet de la qualification des équipements au service après-vente ». Le post cite Michel Krumenacker, CEO de Socomec Group : « En devenant partenaire d'ÆTHER, Socomec entend contribuer à un modèle de IA factory souverain, résilient et durable. » Socomec figure parmi les douze membres annoncés le 08/07/2026. Le post ne mentionne ni contrat, ni montant, ni calendrier, ni participation au capital.",
+   "sources": [
+    "S335",
+    "S319"
+   ],
+   "sources_libelle": [
+    "Post LinkedIn d'Æther Infrastructures, n° 4 (Socomec Group), 23/12/2026",
+    "Post LinkedIn d'Æther Infrastructures, n° 3 (Haffner Energy), début décembre 2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-07-08_aether-12-membres"
+    }
+   ],
+   "majeur": false
+  },
+  {
    "id": "2026-12-30_eurohpc-depot-lot2",
    "date": "2026-12-30",
    "date_affichee": "30 déc. 2026",
@@ -14328,6 +14355,16 @@
    "url": "https://find-and-update.company-information.service.gov.uk/company/11283455/officers",
    "archive": "integral",
    "note": "Relevé dans textes/S334.txt (dates de naissance et adresses de correspondance non reproduites). Pages lues le 23/12/2026 : textes/lus/X_ch_2crsi_ltd_officers_20261223.txt et X_ch_2crsi_ltd_20261223.txt.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S335",
+   "date_source": "2026-12-23",
+   "type": "linkedin",
+   "reference": "Post LinkedIn d'Æther Infrastructures, « Une semaine, un partenaire #4 » : Socomec Group",
+   "url": "https://lnkd.in/p/ejmTxHfM",
+   "archive": "integral",
+   "note": "Texte collé par l'utilisateur le 23/12/2026 à 12 h 20 (post affiché « 48 min »). Les trois salariés remerciés dans le post ne sont pas repris (personnes privées). Aucun contrat, montant, calendrier ni participation au capital. Le n° 3 (S319, début décembre) annonçait un nouveau partenaire « la semaine prochaine ».",
    "texte_archive": "sources_textes.json"
   }
  ],
