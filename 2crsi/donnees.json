@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-25",
- "mis_a_jour": "2026-12-25T11:26",
- "arrete_au": "2026-12-25",
+ "genere_le": "2026-12-28",
+ "mis_a_jour": "2026-12-28T13:01",
+ "arrete_au": "2026-12-28",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -80,8 +80,8 @@
   ]
  },
  "nb": {
-  "evenements": 229,
-  "sources": 322
+  "evenements": 238,
+  "sources": 341
  },
  "evenements": [
   {
@@ -281,6 +281,48 @@
    "majeur": false
   },
   {
+   "id": "2021-07-07_pdg-achat",
+   "date": "2021-07-07",
+   "date_affichee": "7 juil. 2021",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le PDG acquiert 1 200 actions à 4,42 €",
+   "texte": "Déclaration de dirigeant reçue le 08/07/2021 : Alain Wilmouth, PDG, acquiert 1 200 actions le 07/07/2021 au prix moyen de 4,4183 €.",
+   "sources": [
+    "S340"
+   ],
+   "sources_libelle": [
+    "DD AMF 2021DD763117"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2021-07-07",
+      "cloture": 4.38,
+      "volume": 52097,
+      "variation_pct": 2.7,
+      "volume_vs_moy20": 2.3
+     },
+     {
+      "role": "suivante",
+      "date": "2021-07-08",
+      "cloture": 4.19,
+      "volume": 32474,
+      "variation_pct": -4.3,
+      "volume_vs_moy20": 1.3
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
    "id": "2021-12-01_eupilot",
    "date": "2021-12-01",
    "date_affichee": "1er déc. 2021",
@@ -330,6 +372,30 @@
      }
     ]
    },
+   "majeur": false
+  },
+  {
+   "id": "2022-01-14_pdg-achats",
+   "date": "2022-01-14",
+   "date_affichee": "14 janv. au 11 févr. 2022",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le PDG acquiert 10 647 actions entre 4,22 et 4,88 €",
+   "texte": "Trois déclarations de dirigeant : Alain Wilmouth, PDG, acquiert 2 647 actions à 4,8791 € le 14/01/2022 (reçue le 15/01), 3 000 actions à 4,4267 € le 25/01/2022 (reçue le 26/01) et 5 000 actions à 4,2190 € le 11/02/2022 (reçue le 15/02).",
+   "sources": [
+    "S341",
+    "S342",
+    "S343"
+   ],
+   "sources_libelle": [
+    "DD AMF 2022DD816316",
+    "DD AMF 2022DD817634",
+    "DD AMF 2022DD821276"
+   ],
+   "engagements": [],
+   "liens": [],
    "majeur": false
   },
   {
@@ -448,6 +514,48 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2022-12-16_pdg-achat",
+   "date": "2022-12-16",
+   "date_affichee": "16 déc. 2022",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le PDG acquiert 8 000 actions à 3,01 €",
+   "texte": "Déclaration de dirigeant reçue le 19/12/2022 : Alain Wilmouth, PDG, acquiert 8 000 actions le 16/12/2022 à 3,0065 €.",
+   "sources": [
+    "S344"
+   ],
+   "sources_libelle": [
+    "DD AMF 2022DD876778"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2022-12-16",
+      "cloture": 3.1,
+      "volume": 24110,
+      "variation_pct": 10.7,
+      "volume_vs_moy20": 1.8
+     },
+     {
+      "role": "suivante",
+      "date": "2022-12-19",
+      "cloture": 3.32,
+      "volume": 32888,
+      "variation_pct": 7.1,
+      "volume_vs_moy20": 2.3
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2022-12-31_coin-citadel-contrat-caduc",
@@ -881,26 +989,6 @@
    "majeur": false
   },
   {
-   "id": "2023-11-15_haw-achat-2023",
-   "date": "2023-11-15",
-   "date_affichee": "nov. 2023",
-   "sujets": [
-    "gouv"
-   ],
-   "statut": "doc",
-   "titre": "La holding d'Alain Wilmouth acquiert 3,5 M d'actions à 1,10 €",
-   "texte": "Premier actionnaire de 2CRSi.",
-   "sources": [
-    "S021"
-   ],
-   "sources_libelle": [
-    "Registre AMF des transactions de dirigeants"
-   ],
-   "engagements": [],
-   "liens": [],
-   "majeur": false
-  },
-  {
    "id": "2023-11-17_reprise-cotation",
    "date": "2023-11-17",
    "date_affichee": "17 nov. 2023",
@@ -952,6 +1040,95 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2023-11-15_haw-achat-2023",
+   "date": "2023-11-29",
+   "date_affichee": "29 nov. 2023",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "La holding d'Alain Wilmouth acquiert 3,5 M d'actions à 1,10 €",
+   "texte": "Premier actionnaire de 2CRSi. La déclaration de dirigeant correspondante, reçue par l'AMF le 10/10/2024, date l'opération du 29/11/2023 : acquisition de 3 500 000 actions à 1,10 € par Holding Alain Wilmouth SAS, personne morale liée au président.",
+   "sources": [
+    "S021",
+    "S345"
+   ],
+   "sources_libelle": [
+    "Registre AMF des transactions de dirigeants",
+    "DD AMF 2024DD1000042"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2023-11-29",
+      "cloture": 2.12,
+      "volume": 450028,
+      "variation_pct": 26.6,
+      "volume_vs_moy20": 5.3
+     },
+     {
+      "role": "suivante",
+      "date": "2023-11-30",
+      "cloture": 2.38,
+      "volume": 414507,
+      "variation_pct": 12.3,
+      "volume_vs_moy20": 3.8
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2023-12-13_administrateurs-acquisitions",
+   "date": "2023-12-13",
+   "date_affichee": "13 déc. 2023",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Deux administrateurs acquièrent 26 591 actions à 2,01 € (déclaré les 10 et 11/10/2024)",
+   "texte": "Déclarations de dirigeant reçues le 11/10/2024 pour des opérations datées du 13/12/2023 : Michel Wilmouth, administrateur, acquiert 16 376 actions à 2,01 € ; Marie Schang, administrateur, acquiert 10 215 actions à 2,01 €.",
+   "sources": [
+    "S349",
+    "S350"
+   ],
+   "sources_libelle": [
+    "DD AMF 2024DD1000208",
+    "DD AMF 2024DD1000213"
+   ],
+   "engagements": [],
+   "liens": [],
+   "revele_le": "2024-10-11",
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2023-12-13",
+      "cloture": 2.0,
+      "volume": 15521,
+      "variation_pct": 1.0,
+      "volume_vs_moy20": 0.1
+     },
+     {
+      "role": "suivante",
+      "date": "2023-12-14",
+      "cloture": 1.975,
+      "volume": 55609,
+      "variation_pct": -1.2,
+      "volume_vs_moy20": 0.3
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2023-12-19_rfs-consolidation-haw",
@@ -1127,6 +1304,58 @@
    "engagements": [],
    "liens": [],
    "majeur": true
+  },
+  {
+   "id": "2024-03-18_souscriptions-dirigeants",
+   "date": "2024-03-18",
+   "date_affichee": "18 mars 2024",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Souscriptions des dirigeants à la levée de fonds : 265 510 actions à 3,68 € (déclaré le 10/10/2024)",
+   "texte": "Déclarations de dirigeant reçues le 10/10/2024 pour des souscriptions datées du 18/03/2024, à 3,68 € : Holding Alain Wilmouth SAS, personne morale liée au président, 176 630 actions ; Alain Wilmouth, PDG, 75 294 actions ; Michel Wilmouth, administrateur, 13 586 actions.",
+   "sources": [
+    "S346",
+    "S347",
+    "S348"
+   ],
+   "sources_libelle": [
+    "DD AMF 2024DD1000050",
+    "DD AMF 2024DD1000051",
+    "DD AMF 2024DD1000052"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2024-03-14_levee-12m"
+    }
+   ],
+   "revele_le": "2024-10-10",
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2024-03-18",
+      "cloture": 3.83,
+      "volume": 101238,
+      "variation_pct": 5.2,
+      "volume_vs_moy20": 0.6
+     },
+     {
+      "role": "suivante",
+      "date": "2024-03-19",
+      "cloture": 3.84,
+      "volume": 69828,
+      "variation_pct": 0.3,
+      "volume_vs_moy20": 0.5
+     }
+    ]
+   },
+   "majeur": false
   },
   {
    "id": "2024-03-21_distributeur-singapour",
@@ -1750,6 +1979,48 @@
    "majeur": true
   },
   {
+   "id": "2025-03-31_pdg-achat",
+   "date": "2025-03-31",
+   "date_affichee": "31 mars 2025",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le PDG acquiert 7 000 actions à 3,88 €",
+   "texte": "Déclaration de dirigeant reçue le 31/03/2025 : Alain Wilmouth, PDG, acquiert 7 000 actions le 31/03/2025 au prix moyen de 3,8825 €.",
+   "sources": [
+    "S351"
+   ],
+   "sources_libelle": [
+    "DD AMF 2025DD1028688"
+   ],
+   "engagements": [],
+   "liens": [],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2025-03-31",
+      "cloture": 3.875,
+      "volume": 192868,
+      "variation_pct": -3.8,
+      "volume_vs_moy20": 1.3
+     },
+     {
+      "role": "suivante",
+      "date": "2025-04-01",
+      "cloture": 3.94,
+      "volume": 101531,
+      "variation_pct": 1.7,
+      "volume_vs_moy20": 0.7
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
    "id": "2025-04-15_haw-objet-capital",
    "date": "2025-04-15",
    "date_affichee": "15 avr. 2025",
@@ -2138,6 +2409,32 @@
     ]
    },
    "majeur": true
+  },
+  {
+   "id": "2025-08-04_cessions-administratrice",
+   "date": "2025-08-04",
+   "date_affichee": "4 et 5 août 2025",
+   "sujets": [
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Une administratrice cède 9 715 actions à 9,70 €, dont 4 500 issues de BSPCE exercés le même jour",
+   "texte": "Quatre déclarations de dirigeant reçues le 08/08/2025 : Marie Schang, administrateur, cède 832 actions à 9,70 € le 04/08/2025 et 4 383 actions à 9,70 € le 05/08/2025 ; le 05/08, elle exerce des BSPCE du plan du 18/09/2020 (4 500 actions à 3,28 €) et cède le même jour ces 4 500 actions à 9,70 €.",
+   "sources": [
+    "S352",
+    "S353",
+    "S354",
+    "S355"
+   ],
+   "sources_libelle": [
+    "DD AMF 2025DD1052948",
+    "DD AMF 2025DD1052949",
+    "DD AMF 2025DD1052952",
+    "DD AMF 2025DD1052953"
+   ],
+   "engagements": [],
+   "liens": [],
+   "majeur": false
   },
   {
    "id": "2025-08-13_chennai-ch4-site",
@@ -10408,6 +10705,103 @@
    "majeur": false
   },
   {
+   "id": "2026-12-18_presentation-ag-liquidite",
+   "date": "2026-12-18",
+   "date_affichee": "18 déc. 2026",
+   "sujets": [
+    "mkt",
+    "gouv"
+   ],
+   "statut": "doc",
+   "titre": "Le lendemain de l'assemblée, 2CRSi met en ligne « la présentation faite à l'occasion de son Assemblée générale » : huit pages sur la liquidité du titre",
+   "texte": "Le 18/12/2026, le site investisseurs publie, rubrique « Présentations financières » : « 2CRSi met à disposition la présentation faite à l'occasion de son Assemblée générale des actionnaires 2026. » Le document, intitulé « 2CRSi, la valeur la plus échangée d'Euronext Growth Paris », compte huit pages et porte sur les échanges du titre de décembre 2023 à novembre 2026 : « N°1 valeur la plus échangée d'Euronext Growth Paris sur 3 ans », « 3,14 milliards d'euros échangés sur le titre 2CRSi en 36 mois », 87 M€ en 2024, 573 M€ en 2025 et 2 476 M€ de janvier à novembre 2026 (rangs « 8e », « 3e », « 1re »), « 27,3 % des capitaux d'Euronext Growth Paris », « 4 100 transactions en moyenne par séance ». Source indiquée : « Euronext, rapports mensuels Cash. Données au 30 novembre 2026. » Le document ne contient ni chiffre d'activité, ni résultat des votes, ni mention de l'expertise du contrat d'études. Les rapports mensuels d'Euronext donnent pour le titre 87,13 M€ en 2024, 573,00 M€ en 2025 et 2 475,85 M€ sur les onze premiers mois de 2026 (colonne « Turnover total »), 955 665 transactions en 233 séances, et le premier rang d'Euronext Growth Paris sur cette dernière période ; les échanges hors carnet d'ordres y comptent pour 1,09 M€ en 2026. Au 27/12/2026, le site ne porte ni le résultat des votes ni le compte rendu de l'assemblée du 17/12.",
+   "sources": [
+    "S338",
+    "S339"
+   ],
+   "sources_libelle": [
+    "2CRSi, présentation mise en ligne le 18/12/2026",
+    "Euronext, rapports mensuels « Cash » (décembre 2023 à novembre 2026)"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-12-17_ag-2026"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-18",
+      "cloture": 16.94,
+      "volume": 662398,
+      "variation_pct": -13.6,
+      "volume_vs_moy20": 1.9
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-21",
+      "cloture": 17.52,
+      "volume": 243836,
+      "variation_pct": 3.4,
+      "volume_vs_moy20": 0.7
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
+   "id": "2026-12-21_eurohpc-clarification-phase2",
+   "date": "2026-12-21",
+   "date_affichee": "21 déc. 2026",
+   "sujets": [
+    "aether"
+   ],
+   "statut": "doc",
+   "titre": "Appel « AI Gigafactories » : le financement public de la phase 2 ne sera décidé qu'après l'adoption du budget européen 2028-2034, pas avant la mi-2028",
+   "texte": "Annonce publiée le 21/12/2026 sur le portail de l'appel EUROHPC/2026/OP/0008, en réponse à huit questions de candidats. Les offres doivent couvrir les deux phases. La phase 1 « is backed by firm budgetary commitments by the EU and Member States under the current 2021–2027 Multiannual Financial Framework » ; pour la phase 2, « public funding remains conditional on the availability of funds under the next MFF ». La contribution de l'Union et celles des États pour la phase 2 ne seront fixées qu'après l'adoption du cadre financier 2028-2034 et de ses programmes : « This process is not expected to be completed before mid-2028. Therefore the Contracting Authorities will not be in a position to operationalise Phase 2 before mid-2028 at the earliest. » Les candidats présentent la phase 2 sur des hypothèses indicatives, en supposant le financement entier, soit « up to EUR 400 million per project in Lot 1 and up to EUR 800 million per project in Lot 2 in Union funding, matched by at least equivalent contributions from the Member States (always subject to the 17% IT CAPEX ceiling for the Union contribution) », sans changement de la capacité minimale exigée en phase 2. Les engagements fermes de la phase 2 ne naissent qu'à la signature d'un contrat spécifique, « once the requisite Union and Member State public funds are confirmed and made available ». Si les fonds sont inférieurs aux montants indicatifs, les autorités discuteront avec le titulaire et, lorsque la viabilité de la phase 2 en serait atteinte, « may decide not to put forward Phase 2 ». Une autre annonce, du 17/12/2026, signale une annexe 2 mise à jour pour les engagements financiers du Danemark, de la Finlande et de la Suède au lot 1 (annexe non relue ici). La France relève du lot 1.",
+   "sources": [
+    "S337"
+   ],
+   "sources_libelle": [
+    "Portail Funding & Tenders, annonces des 17/12 et 21/12/2026"
+   ],
+   "engagements": [],
+   "liens": [
+    {
+     "type": "precise",
+     "cible": "2026-07-30_eurohpc-cahier-des-charges"
+    }
+   ],
+   "seance": {
+    "jour_de_bourse": true,
+    "heure": null,
+    "seances": [
+     {
+      "role": "jour",
+      "date": "2026-12-21",
+      "cloture": 17.52,
+      "volume": 243836,
+      "variation_pct": 3.4,
+      "volume_vs_moy20": 0.7
+     },
+     {
+      "role": "suivante",
+      "date": "2026-12-22",
+      "cloture": 17.48,
+      "volume": 116585,
+      "variation_pct": -0.2,
+      "volume_vs_moy20": 0.3
+     }
+    ]
+   },
+   "majeur": false
+  },
+  {
    "id": "2026-12-23_aether-socomec",
    "date": "2026-12-23",
    "date_affichee": "23 déc. 2026",
@@ -14399,6 +14793,196 @@
    "url": "https://www.yahoo.com/news/articles/data-center-plan-rural-residents-130000399.html",
    "archive": "extrait",
    "note": "",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S337",
+   "date_source": "2026-12-21",
+   "type": "officiel",
+   "reference": "Portail Funding & Tenders, appel EUROHPC/2026/OP/0008, annonces « Clarification on Phase 2 Implementation and Public Funding Conditionality » (21/12/2026, 14 h 57) et « Update of Annex 2 » (17/12/2026, 16 h 20)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/bc712395-692d-41ab-aa25-8e254ae86eb2-CN",
+   "archive": "integral",
+   "note": "Rubrique « Announcements » lue le 27/12/2026 par le navigateur du PC ; texte dans textes/S337.txt. L'annexe 2 mise à jour n'a pas été ouverte.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S338",
+   "date_source": "2026-12-18",
+   "type": "CP newsroom",
+   "reference": "2CRSi, « 2CRSi, la valeur la plus échangée d'Euronext Growth Paris », présentation « faite à l'occasion de son Assemblée générale des actionnaires 2026 » (8 pages), site investisseurs, rubrique « Présentations financières », publiée le 18/12/2026",
+   "url": "https://investors.2crsi.com/blog/presentations-financieres-5/assemblee-generale-des-actionnaires-2026-197",
+   "archive": "integral",
+   "note": "Texte extrait du PDF le 22/12/2026 (textes/S338.txt) ; fichier créé le 18/12/2026 à 9 h 32 d'après ses métadonnées ; annonce non réglementée (absente du flux).",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S339",
+   "date_source": "2026-12-10",
+   "type": "officiel",
+   "reference": "Euronext, rapports mensuels « Cash » de décembre 2023 à novembre 2026 (fichiers « Cash AAAAMM.xlsx », feuilles « SM - Instrument level MTD » et « YTD ») ; dernier fichier, novembre 2026, daté du 10/12/2026",
+   "url": "https://live.euronext.com/en/resources/statistics/nextmonth-cash",
+   "archive": "integral",
+   "note": "36 fichiers lus par programme le 27/12/2026 (navigateur du PC) ; relevé de la ligne 2CRSI de chaque mois dans textes/S339.txt ; totaux de marché et rangs : calculs sur les lignes « ALXP » des feuilles de cumul annuel.",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S340",
+   "date_source": "2021-07-08",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2021DD763117 (reçue le 8 juillet 2021) : acquisition de 1 200 actions à 4,4183 € le 7 juillet 2021 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_21_763117_8514054.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S341",
+   "date_source": "2022-01-15",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2022DD816316 (reçue le 15 janvier 2022) : acquisition de 2 647 actions à 4,8791 € le 14 janvier 2022 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_22_816316_8835772.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S342",
+   "date_source": "2022-01-26",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2022DD817634 (reçue le 26 janvier 2022) : acquisition de 3 000 actions à 4,4267 € le 25 janvier 2022 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_22_817634_8852891.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S343",
+   "date_source": "2022-02-15",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2022DD821276 (reçue le 15 février 2022) : acquisition de 5 000 actions à 4,2190 € le 11 février 2022 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_22_821276_8894786.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S344",
+   "date_source": "2022-12-19",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2022DD876778 (reçue le 19 décembre 2022) : acquisition de 8 000 actions à 3,0065 € le 16 décembre 2022 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_22_876778_9591090.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S345",
+   "date_source": "2024-10-10",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000042 (reçue le 10 octobre 2024) : acquisition de 3 500 000 actions à 1,10 € le 29 novembre 2023 (Holding Alain Wilmouth SAS, personne morale liée au président)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000042_10897099.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S346",
+   "date_source": "2024-10-10",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000050 (reçue le 10 octobre 2024) : souscription de 176 630 actions à 3,68 € le 18 mars 2024 (Holding Alain Wilmouth SAS, personne morale liée au président)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000050_10897234.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S347",
+   "date_source": "2024-10-10",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000051 (reçue le 10 octobre 2024) : souscription de 75 294 actions à 3,68 € le 18 mars 2024 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000051_10897246.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S348",
+   "date_source": "2024-10-10",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000052 (reçue le 10 octobre 2024) : souscription de 13 586 actions à 3,68 € le 18 mars 2024 (Michel Wilmouth, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000052_10897258.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S349",
+   "date_source": "2024-10-11",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000208 (reçue le 11 octobre 2024) : acquisition de 16 376 actions à 2,01 € le 13 décembre 2023 (Michel Wilmouth, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000208_10899228.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S350",
+   "date_source": "2024-10-11",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2024DD1000213 (reçue le 11 octobre 2024) : acquisition de 10 215 actions à 2,01 € le 13 décembre 2023 (Marie Schang, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_24_1000213_10899300.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S351",
+   "date_source": "2025-03-31",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2025DD1028688 (reçue le 31 mars 2025) : acquisition de 7 000 actions à 3,8825 € le 31 mars 2025 (Alain Wilmouth, PDG)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_25_1028688_11278350.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S352",
+   "date_source": "2025-08-08",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2025DD1052948 (reçue le 8 août 2025) : cession de 832 actions à 9,70 € le 4 août 2025 (Marie Schang, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_25_1052948_11580122.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S353",
+   "date_source": "2025-08-08",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2025DD1052949 (reçue le 8 août 2025) : cession de 4 383 actions à 9,70 € le 5 août 2025 (Marie Schang, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_25_1052949_11580134.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S354",
+   "date_source": "2025-08-08",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2025DD1052952 (reçue le 8 août 2025) : exercice de BSPCE, 4 500 actions à 3,28 € le 5 août 2025 (Marie Schang, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_25_1052952_11580176.pdf",
+   "texte_archive": "sources_textes.json"
+  },
+  {
+   "id": "S355",
+   "date_source": "2025-08-08",
+   "type": "registre",
+   "reference": "Déclaration de dirigeant AMF 2025DD1052953 (reçue le 8 août 2025) : cession de 4 500 actions à 9,70 € le 5 août 2025, issues de la levée de BSPCE (Marie Schang, administrateur)",
+   "url": "https://bdif.amf-france.org/fr?societes=RS00006601_2CRSI",
+   "archive": "integral",
+   "note": "PDF archivé : textes/pdf/DD_25_1052953_11580188.pdf",
    "texte_archive": "sources_textes.json"
   }
  ],
