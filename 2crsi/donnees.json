@@ -21,9 +21,9 @@
   "lieux": "précision : site, ville, région ou pays ; la localisation au niveau région/pays est approximative"
  },
  "page": "index.html",
- "genere_le": "2026-12-28",
- "mis_a_jour": "2026-12-28T13:11",
- "arrete_au": "2026-12-28",
+ "genere_le": "2026-12-29",
+ "mis_a_jour": "2026-12-29T19:08",
+ "arrete_au": "2026-12-29",
  "version_provisoire": false,
  "config": {
   "code": "2crsi",
@@ -1094,14 +1094,16 @@
    ],
    "statut": "doc",
    "titre": "Deux administrateurs acquièrent 26 591 actions à 2,01 € (déclaré les 10 et 11/10/2024)",
-   "texte": "Déclarations de dirigeant reçues le 11/10/2024 pour des opérations datées du 13/12/2023 : Michel Wilmouth, administrateur, acquiert 16 376 actions à 2,01 € ; Marie Schang, administrateur, acquiert 10 215 actions à 2,01 €. Les déclarations nomment « Marie Schang » ; les rapports annuels et la liste du conseil nomment l'administratrice Estelle Schang : écart de prénom non expliqué.",
+   "texte": "Déclarations de dirigeant reçues le 11/10/2024 pour des opérations datées du 13/12/2023 : Michel Wilmouth, administrateur, acquiert 16 376 actions à 2,01 € ; Marie Schang, administrateur, acquiert 10 215 actions à 2,01 €. Les déclarations nomment « Marie Schang » ; le rapport du conseil du 04/11/2025 sur les résolutions nomme l'administratrice « Marie-Estelle Schang », le rapport annuel 2025-26 « Estelle Schang ».",
    "sources": [
     "S349",
-    "S350"
+    "S350",
+    "S181"
    ],
    "sources_libelle": [
     "DD AMF 2024DD1000208",
-    "DD AMF 2024DD1000213"
+    "DD AMF 2024DD1000213",
+    "Rapport du conseil sur les résolutions, 04/11/2025"
    ],
    "engagements": [],
    "liens": [],
@@ -2419,18 +2421,20 @@
    ],
    "statut": "doc",
    "titre": "Une administratrice cède 9 715 actions à 9,70 €, dont 4 500 issues de BSPCE exercés le même jour",
-   "texte": "Quatre déclarations de dirigeant reçues le 08/08/2025 : Marie Schang, administrateur, cède 832 actions à 9,70 € le 04/08/2025 et 4 383 actions à 9,70 € le 05/08/2025 ; le 05/08, elle exerce des BSPCE du plan du 18/09/2020 (4 500 actions à 3,28 €) et cède le même jour ces 4 500 actions à 9,70 €. Les déclarations nomment « Marie Schang » ; les rapports annuels et la liste du conseil nomment l'administratrice Estelle Schang : écart de prénom non expliqué.",
+   "texte": "Quatre déclarations de dirigeant reçues le 08/08/2025 : Marie Schang, administrateur, cède 832 actions à 9,70 € le 04/08/2025 et 4 383 actions à 9,70 € le 05/08/2025 ; le 05/08, elle exerce des BSPCE du plan du 18/09/2020 (4 500 actions à 3,28 €) et cède le même jour ces 4 500 actions à 9,70 €. Les déclarations nomment « Marie Schang » ; le rapport du conseil du 04/11/2025 sur les résolutions nomme l'administratrice « Marie-Estelle Schang », le rapport annuel 2025-26 « Estelle Schang ».",
    "sources": [
     "S352",
     "S353",
     "S354",
-    "S355"
+    "S355",
+    "S181"
    ],
    "sources_libelle": [
     "DD AMF 2025DD1052948",
     "DD AMF 2025DD1052949",
     "DD AMF 2025DD1052952",
-    "DD AMF 2025DD1052953"
+    "DD AMF 2025DD1052953",
+    "Rapport du conseil sur les résolutions, 04/11/2025"
    ],
    "engagements": [],
    "liens": [],
@@ -3193,16 +3197,18 @@
    ],
    "statut": "doc",
    "titre": "Exercice de 57 671 BSPCE à 3,28 € (plan n° 2, 2020-2025)",
-   "texte": "Trois déclarations du 16/01/2026, toutes à 3,28 € : l'administrateur Michel Wilmouth 35 490 actions (la déclaration indique une transaction au « 16 janvier 2025 », vraisemblablement une coquille pour 2026), une administratrice, Marie Schang selon la déclaration, 17 745 actions, et une personne liée au PDG 4 436 actions. La liste du conseil au 31/03/2026 nomme Estelle Schang : écart de prénom non expliqué.",
+   "texte": "Trois déclarations du 16/01/2026, toutes à 3,28 € : l'administrateur Michel Wilmouth 35 490 actions (la déclaration indique une transaction au « 16 janvier 2025 », vraisemblablement une coquille pour 2026), une administratrice, Marie Schang selon la déclaration, 17 745 actions, et une personne liée au PDG 4 436 actions. La liste du conseil au 31/03/2026 nomme Estelle Schang ; le rapport du conseil du 04/11/2025 sur les résolutions écrit « Marie-Estelle Schang ».",
    "sources": [
     "S124",
     "S125",
-    "S126"
+    "S126",
+    "S181"
    ],
    "sources_libelle": [
     "DD AMF 2026DD1089430",
     "DD AMF 2026DD1089433",
-    "DD AMF 2026DD1089447"
+    "DD AMF 2026DD1089447",
+    "Rapport du conseil sur les résolutions, 04/11/2025"
    ],
    "engagements": [],
    "liens": [],
